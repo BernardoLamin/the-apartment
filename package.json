@@ -1,0 +1,22 @@
+{
+  "name": "the-apartment",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "scripts": {
+    "start": "vite --open",
+    "build:site": "tsc -p tsconfig.app.json --noEmit && vite build --mode site",
+    "build": "tsc --project tsconfig.app.json && vite build",
+    "preview": "vite preview",
+    "test": "node tests/jogar.mjs"
+  },
+  "dependencies": {
+    "@fontsource/rock-salt": "^5.0.0",
+    "@fontsource/vt323": "^5.0.0",
+    "phaser": "4.3.0"
+  },
+  "devDependencies": {
+    "typescript": "6.0.3",
+    "vite": "8.4.4"
+  }
+}

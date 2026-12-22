@@ -1,0 +1,30 @@
+THE APARTMENT: NO WAY OUT — CRÉDITOS E LICENÇAS
+
+Código-base: remarkablegames/phaser-rpg, (c) 2026 Menglin "Mark" Xu, licença MIT (ver LICENSE-phaser-rpg).
+Motor: Phaser 4 (MIT). Fontes: VT323 e Rock Salt, via Fontsource (ver licença de cada pacote).
+
+RETRATOS E ILUSTRAÇÕES (public/assets/faces e cenas)
+  Desenhados para este jogo, em vetor (tools/tinta).
+
+PERSONAGENS NO MAPA (public/assets/chars)
+  LiberatedPixelCup/Universal-LPC-Spritesheet-Character-Generator
+  https://github.com/LiberatedPixelCup/Universal-LPC-Spritesheet-Character-Generator
+  Alterações: camadas combinadas, recoloridas, recortadas e contornadas.
+  As folhas combinadas são distribuídas sob CC-BY-SA 3.0.
+
+CENÁRIO E ITENS (public/assets/props.png, tex e itens)
+  LPC Revised, https://github.com/ElizaWy/LPC — OGA-BY 3.0. Alterações: recortes reunidos em um atlas.
+  Privada, banheira, bueiro, vela, latas, saco de lixo, remédio, colchão, rádio, mochilas, quadro de luz, interfone,
+  gerador, escombro, válvulas, escotilha, canos, armários de metal, aquecedor, secadora, lampião, lanterna, pilhas,
+  bichos de pelúcia, coleira, fósforos, pé de cabra, capa, álbum, mapa de giz, água e passarela do esgoto:
+  UltimateCataclysm (I-am-Erk/CDDA-Tilesets, Cataclysm: Dark Days Ahead) — CC-BY-SA 3.0. Alterações: recorte, cor e escala.
+  http://creativecommons.org/licenses/by-sa/3.0/
+  Por conter essas partes, o atlas props.png é distribuído sob CC-BY-SA 3.0.
+  Ícones de chaves, comida, corda, carta, mapa e caderno: psy88620/game-assets — CC0 1.0.
+  Corrente da portaria, alavancas, laço vermelho e a praça atrás do portão: desenhados para este jogo.
+
+SONS (public/assets/som)
+  Oculus Audio Pack 1, (c) 2015 Oculus VR, LLC, via facebookincubator/Meta-open-sound — CC BY 4.0
+  https://creativecommons.org/licenses/by/4.0/
+  Alterações: conversão para MP3 mono; mus_sonho.mp3 é o órgão invertido e mais grave; chiado.mp3 é a chuva filtrada.
+  mus_apto.mp3, mus_lembranca.mp3 e mus_fim.mp3: montagem com amostras do Meta Piano — CC0 1.0.

@@ -1,0 +1,38 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Quem está jogando</title>
+<style>
+body{margin:0;background:#0e0b10;color:#ead9bd;font:16px/1.45 system-ui,sans-serif}main{max-width:900px;margin:auto;padding:24px 16px}
+h1{font-size:1.5rem;margin:0 0 4px}h2{font-size:1.1rem;margin:32px 0 10px}p{color:#a89d92;margin:4px 0}
+#n{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:20px;margin-top:20px}#n b{display:block;font-size:2rem;line-height:1.1}
+.l{display:grid;grid-template-columns:minmax(130px,1fr) 2fr 3.5em;gap:10px;align-items:center;padding:3px 0}.l i{background:#c03a44;height:12px;border-radius:2px;min-width:1px}.l span:last-child{text-align:right}
+#b{font:inherit;width:100%;max-width:320px;box-sizing:border-box;padding:8px 10px;margin-bottom:8px;color:inherit;background:#1a151e;border:1px solid #5b5160;border-radius:4px}
+.r{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.9rem}td,th{text-align:left;padding:7px 12px 7px 0;border-bottom:1px solid #2b2530;white-space:nowrap}th{color:#a89d92;font-weight:500}
+</style></head><body><main><h1>Quem está jogando</h1><p id="s">Carregando...</p><div id="n"></div><div id="u" hidden><h2>Últimas partidas</h2><input id="b" type="search" placeholder="Procurar nick" aria-label="Procurar nick"><div class="r" id="t"></div></div><div id="c"></div></main><script>
+const N=['Acordar','Ver a geladeira','Procurar comida','Batida na porta','Achar o remédio','Vizinho do 302','Dormir','Sonho','Fim do capítulo 1','Cap. 2: acordar','Corredor','Escada','Segundo andar','Dona Irene','Térreo','Voltar ao 301','Ashley','Sonho do corredor','Revelação','Fim do capítulo 2','Cap. 3: a mala','Descer','Porão','Heitor','Válvulas','Esgoto','Portão','Pregar a porta','Final'];
+const T={lata:'A lata',vizinho:'O vizinho',pacto:'O pacto',corpo:'Dona Irene',policia:'A sargento'};
+const V={dividir:'Dividiu',guardar:'Guardou',mentir:'Mentiu',dividir_v:'Dividiu',troca:'Trocou',roubar:'Roubou',ignorar:'Ignorou',aceitar:'Aceitou',recusar:'Recusou',cobrir:'Cobriu',levar:'Levou tudo',usar:'Usou',verdade:'Contou a verdade',mentira:'Mentiu',culpar:'Culpou o vizinho',enterro:'Enterro',amanhecer:'Amanhecer',apodrecer:'Apodrecimento',caos:'Caos'};
+const q=s=>document.querySelector(s),c=(t,x,p)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;p&&p.append(e);return e};
+const min=s=>s<60?'menos de 1 min':s<3600?Math.round(s/60)+' min':Math.floor(s/3600)+' h '+Math.round(s%3600/60)+' min';
+const barras=(t,l,m)=>{c('h2',t,q('#c'));for(const[a,b]of l){const d=c('div',null,q('#c'));d.className='l';c('span',a,d);c('i',null,d).style.width=(m?b/m*100:0)+'%';c('span',b,d)}};
+let TODAS=[];
+function tabela(){
+ const P=TODAS,busca=q('#b').value.trim().toLowerCase();q('#t').replaceChildren();const b=c('table',null,q('#t')),h=c('tr',null,b);
+ for(const x of['Jogador','Última vez','Parou em','Tempo','Final','Lembranças','Aparelho'])c('th',x,h);
+ for(const p of P.filter(p=>(p.nick+' #'+p.jogador.slice(0,4)).toLowerCase().includes(busca)).slice(0,50)){const l=c('tr',null,b);for(const x of[(p.nick||'Sem nick')+' #'+p.jogador.slice(0,4),new Date(p.visto*1000).toLocaleString('pt-BR',{dateStyle:'short',timeStyle:'short'}),N[p.etapa]+(p.pulou?' (pulou capítulo)':''),min(p.segundos),p.finais.map(f=>V[f]).join(', ')||'Nenhum',p.lembrancas+' de 15',p.celular?'Celular':'Computador'])c('td',x,l)}
+}
+q('#b').addEventListener('input',tabela);
+async function vai(){
+ const k=location.hash.slice(1);if(!k){q('#s').textContent='Abra pelo link completo, com a chave no fim.';return}
+ let r;try{r=await fetch('%VITE_PROGRESSO%/dados',{headers:{authorization:'Bearer '+k}})}catch{q('#s').textContent='Sem conexão. Tento de novo em um minuto.';return}
+ if(!r.ok){q('#s').textContent=r.status==401?'Chave errada.':'O servidor não respondeu direito. Tento de novo em um minuto.';return}
+ const{partidas:P}=await r.json(),agora=Date.now()/1000;q('#n').replaceChildren();q('#c').replaceChildren();
+ q('#s').textContent=P.length?'Atualizado às '+new Date().toLocaleTimeString('pt-BR')+'. Atualiza sozinho a cada minuto.':'Ninguém jogou ainda.';
+ if(!P.length)return;
+ const f=P.filter(p=>p.finais.length),so=P.filter(p=>!p.pulou),t=P.map(p=>p.segundos).sort((a,b)=>a-b);
+ for(const[a,b]of[['Jogando agora',P.filter(p=>agora-p.visto<180).length],['Pessoas',new Set(P.map(p=>p.jogador)).size],['Partidas',P.length],['Chegaram a um final',f.length],['Tempo típico',min(t[t.length>>1])]]){const d=c('div',null,q('#n'));c('b',b,d);c('span',a,d)}
+ barras('Até onde chegaram (partidas desde o começo)',N.map((n,i)=>[n,so.filter(p=>p.etapa>=i&&(i!=27||p.etapa==27||p.finais.includes('apodrecer'))).length]),so.length);
+ barras('Finais',['enterro','amanhecer','apodrecer','caos'].map(k=>[V[k],P.filter(p=>p.finais.includes(k)).length]),f.length);
+ for(const k in T){const m={};for(const p of so)if(p.escolhas[k])m[p.escolhas[k]]=(m[p.escolhas[k]]||0)+1;const l=Object.entries(m);if(l.length)barras(T[k],l.sort((a,b)=>b[1]-a[1]).map(([a,b])=>[V[a]||a,b]),l.reduce((s,x)=>s+x[1],0))}
+ q('#u').hidden=false;TODAS=P;tabela();
+}
+vai();setInterval(vai,60000);
+</script></body></html>

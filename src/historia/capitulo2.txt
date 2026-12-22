@@ -1,0 +1,976 @@
+// ROTEIRO DO CAPÍTULO 2 — O PRÉDIO. Mesmo formato do capítulo 1.
+
+== c2_titulo ==
+* CAPÍTULO 2
+* O PRÉDIO
+* DIA 61. ONZE DA NOITE.
+
+== c2_acordar ==
+[som: impacto2]
+* Madeira quebrando. Muita, de uma vez só. No corredor.
+* A Ashley já está sentada na sua cama. Você não sente mais quando ela chega.
+Ashley (normal): Foi o 303.
+Andrew (assustado): O 303 tá vazio, Ley.
+Ashley (normal): É.
+Ashley (desvia): Agora tá.
+[som: arrasta]
+* Passos pesados. Alguém empurrando móveis. Depois, nada.
+Andrew (assustado): Você sabia que tinha gente lá dentro?
+Ashley (normal): Eu sabia que tinha barulho.
+Andrew (normal): Eu vou olhar.
+Ashley (sorrindo): A gente vai olhar.
+
+// ------------------------------------------------------------- 3º andar
+
+== c2_corredor_chega ==
+* A porta do 303 está aberta. As tábuas estão no chão, partidas no meio.
+* Foram quebradas por dentro.
+Andrew (assustado): Eu nunca tinha olhado essas tábuas de perto.
+Ashley (normal): Ninguém olha. Tábua é tábua.
+
+== ripas_303 ==
+* Não é madeira do governo. É fina, envernizada, com um furo em cada ponta.
+* Ripa de estrado. De cama.
+Andrew (vazio): ...Quatro.
+
+== martelo ==
+* O martelo do pai. Você não encosta nele de novo.
+
+== c2_303_entra ==
+* A Ashley entra na frente. Quando você chega, ela está parada de cara para a parede, com uma mão no bolso.
+* O lugar cheira a gente. A muita gente, de uma pessoa só.
+Ashley (normal): Não encosta em nada.
+
+== riscos303 ==
+* Riscos na parede, feitos com prego. De cinco em cinco. Você conta duas vezes.
+* Trinta e oito.
+Andrew (normal): Hoje é dia 61. Sessenta e um menos trinta e oito...
+Ashley (normal): Vinte e três.
+* Ela respondeu rápido demais.
+
+== latas303 ==
+* Latas vazias. Dezenas. Lambidas, enfileiradas por tamanho.
+* Três pessoas comeriam isso em duas semanas. Uma pessoa sozinha, com cuidado, faz durar trinta e oito dias.
+* Era comida de viagem.
+
+== colchao303 ==
+* Um colchão, encostado na parede do 301. Na sua parede.
+* Do lado, um copo de vidro de boca para baixo. É o jeito mais antigo de escutar o vizinho.
+
+== plano303 ==
+* Um papel pregado na altura dos olhos. O prédio desenhado de lado, com uma linha descendo.
+* "DIA 23, 4H. ESCADA, PORÃO, ESGOTO, RUA."
+* "MOCHILAS: 3. Eu, o Andrew e"
+* O resto foi arrancado.
+Andrew (assustado): É o meu nome. Por que tem o meu nome?
+Ashley (normal): Deve ter outro Andrew.
+Andrew (assustado): Eu não lembro disso. Eu não lembro de plano nenhum.
+Ashley (normal): Então não era seu.
+
+== plano303_depois ==
+* A marca de fita na parede. O papel está com você.
+
+== mochila303 ==
+* Três mochilas. Duas foram esvaziadas até a costura.
+* A terceira nunca foi aberta. Tem um nome na fita crepe: "ANDREW".
+* Dentro: meias secas, um casaco do seu tamanho e uma lanterna.
+Andrew (triste): Ele fez uma mochila pra mim.
+Ashley (normal): Um estranho fez uma mala pra você. Que fofo.
+
+== mochila303_depois ==
+* As outras duas estão vazias. Uma era dele. A outra tem um resto de fita crepe. O nome foi arrancado.
+
+== c2_303_fim ==
+[som: arrasta]
+* Lá na escada, um móvel range. Depois outro, mais longe. Mais embaixo.
+Andrew (assustado): Ele desceu.
+Ashley (normal): E fechou a passagem atrás dele. Esperto.
+Andrew (normal): O plano fala do porão. Se tem uma saída...
+Ashley (desvia): Você quer ir atrás dele.
+Andrew (normal): Eu quero ir atrás da saída.
+* Ela pensa. Dá para ver ela pensando.
+Ashley (sorrindo): Tá. Mas eu vou junto.
+
+== c2_escada_cedo ==
+* Os móveis que estavam aqui foram arrastados escada adentro. Dá para passar de lado.
+Andrew (normal): Primeiro o 303. Quem ficou lá dentro pode ter deixado alguma coisa.
+
+== c2_porta_304 ==
+* Trancada. A família saiu e levou a chave. Mas síndica costuma ter chave de tudo.
+
+== lixo2 ==
+* Nem os sacos têm mais nada dentro. Alguém já passou por aqui antes de vocês.
+
+== c2_cama_andrew ==
+* Agora não. Tem alguma coisa andando pelo prédio.
+
+== c2_janela ==
+* Entre as tábuas, a rua. Chove. Um poste pisca, sozinho, para ninguém.
+
+// ---------------------------------------------------------------- escada
+
+== escada_chega ==
+* Tudo que estava no corredor foi puxado para cá e jogado de qualquer jeito.
+Andrew (normal): Dá pra passar. É só achar a ordem.
+Ashley (normal): Você empurra. Eu olho.
+
+== monte ==
+* Pesado demais. Esse não sai daí.
+
+== vao_mesa ==
+* Embaixo da mesa sobra um vão, bem estreito. Os joelhos de alguém pequeno limparam a poeira, de um lado até o outro.
+* Mais de uma vez.
+Andrew (desvia): Um gato, talvez.
+
+== cadeira_fita ==
+* Uma cadeira de cozinha. Tem uma fita vermelha amarrada no encosto.
+Andrew (assustado): Essa cadeira é da nossa cozinha.
+Ashley (normal): Parece.
+Andrew (assustado): Quem empilhou isso tudo, Ley? Foram os soldados. Não foram?
+Ashley (normal): Foram os soldados.
+* Ela não pisca.
+
+== escada_passou ==
+* O caminho abre. Um ar frio sobe pelos degraus, com cheiro de esgoto e de chuva.
+Ashley (sorrindo): Viu? Você sempre dá um jeito.
+
+// -------------------------------------------------------------- 2º andar
+
+== andar2_chega ==
+* O segundo andar. Escuro de verdade. Do tipo que tem peso.
+* A lanterna do 303 acende na primeira tentativa.
+Andrew (normal): Tem um quadro de luz em cada andar. No fim do corredor.
+Ashley (normal): Anda devagar.
+
+== vulto_1 ==
+[som: rangido]
+* Tem alguém no fim do corredor. Parado. Olhando direto para a luz.
+Andrew (assustado): ...Ei.
+
+== vulto_2 ==
+* Ele corre. Os passos descem um andar, dois. Uma porta de ferro bate lá embaixo.
+Ashley (normal): Ele sabe o caminho.
+Andrew (assustado): Ele olhou pra mim como se me conhecesse.
+
+== desce_escuro ==
+* Os degraus somem no escuro. Alguns somem mesmo. Sem luz, não.
+
+== desce_cedo ==
+Andrew (normal): Primeiro a síndica. Quem tem a chave deste prédio é ela.
+
+== porta_204_escuro ==
+* Sem luz não dá para ler nem o número. Lá dentro, um relógio.
+
+== porta_201 ==
+* 201. A chave está na fechadura, do lado de fora. Alguém saiu sem planejar voltar.
+
+== porta_202 ==
+* 202. Estas tábuas são do governo mesmo. Madeira grossa, carimbo, pregos tortos. Bem diferente das outras.
+
+== porta_203 ==
+* 203. O capacho diz BEM-VINDOS. Alguém virou ele de cabeça para baixo.
+
+== aviso2 ==
+* "REUNIÃO DE MORADORES. DIA 12, 20H, NA PORTARIA. ASSUNTO: A PORTA. Tragam máscara e cadeira. Irene, síndica, 204."
+
+== quadro_luz ==
+* O quadro de luz. Alguém desligou tudo e embaralhou os fios.
+* Não foi defeito. Foi capricho.
+
+== quadro_luz_deixa ==
+* Você tira a mão. O escuro continua no lugar.
+
+== quadro_luz_depois ==
+* Zumbindo. Melhor não encostar.
+
+== luz_acende ==
+[som: caixa_luz]
+* As lâmpadas acordam uma por uma, reclamando.
+[som: relogio]
+* E atrás da porta do 204, um relógio de parede bate meia-noite.
+[se: lembra dia15]
+Andrew (assustado): Esse relógio. Eu já ouvi esse relógio. No interfone.
+[fim se]
+Andrew (normal): O 204 é da síndica. A Dona Irene.
+Ashley (desvia): Essa luz aparece da rua, Andy. Só pra você saber.
+
+== ap204_chega ==
+* Tudo no lugar. Uma toalhinha de crochê em cima de cada coisa. Cheiro de chá frio.
+* A poltrona está virada para a janela. Por cima do encosto, um coque branco.
+Andrew (normal): Dona Irene? Desculpa entrar assim. É o menino do 301.
+* O relógio responde. Ela, não.
+
+== irene ==
+[imagem: irene]
+Andrew (normal): Dona Irene?
+* Você dá a volta devagar. Ela está de xale, com as mãos no colo. Parece que parou no meio de um pensamento.
+* Faz alguns dias. Não tem nada de feio aqui. É isso que é horrível.
+Andrew (chorando): Ela tava aqui embaixo. Ela tava bem aqui embaixo o tempo todo.
+[imagem: fim]
+Ashley (normal): Ela era velha, Andy.
+Andrew (chorando): Ela pediu açúcar, Ley.
+
+== irene_depois ==
+[se: não corpo=cobrir]
+* Você não consegue chegar perto de novo.
+[fim se]
+[se: corpo=cobrir]
+* A colcha está direitinha. Você ajeita mesmo assim.
+[fim se]
+
+== caderno_cedo ==
+* Um caderno de capa azul, aberto na mesinha. Primeiro, ela.
+
+== caderno204 ==
+[som: pagina]
+* Um caderno de capa azul. Letra redonda, de quem foi professora.
+* "DIA 1. O rapaz do exército me chamou de vó. Levei café para ele."
+* Você pula para a última página escrita.
+* "DIA 50. Fiz a conta três vezes. Duas latas. São para os meninos do 301, se eles descerem. Eu já não tenho muita fome."
+Andrew (chorando): Ela guardou pra gente.
+* No meio do caderno falta uma folha. A do Dia 23. O rasgo é novo.
+* A Ashley está olhando pela janela, com a mão no bolso.
+
+== latas204 ==
+* Duas latas de pêssego, com um cartão encostado. "Para os meninos do 301."
+
+== latas204_depois ==
+* O cartão ficou. "Para os meninos do 301."
+
+== relogio204 ==
+* Meia-noite e pouco. Um relógio desses anda oito dias com a corda cheia.
+* O pêndulo está quase parando.
+
+== armario204 ==
+* O armário de mantimentos. Vazio, fora um pote de vidro na última prateleira.
+* Açúcar. Meio quilo.
+Andrew (chorando): Ela tinha açúcar.
+* Ela não subiu por causa do açúcar.
+
+== janela204 ==
+* Daqui dá para ver a rua inteira. Ela via quem ia embora. Via quem chegava, também. Ninguém chegava.
+
+== comoda204 ==
+* Retratos. Três filhos, sete netos. Um maço de cartas que ela escreveu, com o mesmo carimbo em todas.
+* "DEVOLVER AO REMETENTE. ZONA FECHADA."
+
+== corpo ==
+* Você está de joelhos no tapete. Não lembra de ter ajoelhado.
+Ashley (normal): Ela era a síndica. Tem a chave de tudo. Da portaria, do porão.
+Ashley (normal): E não vai mais precisar do casaco. Nem das latas.
+Andrew (triste): Ley...
+Ashley (desvia): Eu só tô falando em voz alta o que você vai pensar daqui a dez minutos.
+Ashley (normal): Tem outra coisa. Ninguém para na rua por causa da gente. Mas uma velhinha, sentada na portaria, sozinha? Alguém ia parar.
+* Ela fala baixinho, com carinho, como quem escolhe o lugar de um sofá.
+- Cobrir ela. Pegar só as chaves.
+- Levar tudo que serve.
+- Descer com ela até a portaria, para alguém ver.
+
+== corpo_cobrir ==
+[som: pano]
+* Você pega a colcha da cama dela e cobre devagar. Ajeita nos ombros, como se ela ainda pudesse sentir frio.
+Andrew (triste): Desculpa pelo açúcar.
+[som: chave]
+* As chaves estavam na mão dela. Uma etiqueta para cada andar. Ela esperava que alguém viesse buscar.
+Ashley (triste): Você faria isso por mim?
+Andrew (normal): Faria.
+Ashley (normal): Não. Você não ia conseguir parar de olhar.
+
+== corpo_levar ==
+[som: pano]
+* Vocês esvaziam o apartamento em quatro minutos. A Ashley diz o nome das coisas e você vai enfiando na sacola.
+Ashley (normal): Latas. Vela. Meia de lã. Esse casaco. E a chave, Andy. Tá na mão dela.
+[som: chave]
+* A mão não solta de primeira.
+Andrew (vazio): ...
+Ashley (sorrindo): Viu? Foi rápido.
+
+== corpo_usar ==
+* Você não diz nem sim nem não. Quando percebe, já está segurando um lado da poltrona.
+[som: arrasta]
+* A poltrona bate em cada degrau. A Ashley vai na frente, avisando: "cuidado". Não é com você que ela fala.
+* Vocês ajeitam o xale. Viram ela para a rua. De longe, parece que está esperando alguém.
+Ashley (sorrindo): Ficou bom. Ela gostava de receber.
+Andrew (vazio): Ela tá gelada, Ley.
+Ashley (normal): Shh. Já passou. Já passou.
+
+== corpo_segue ==
+Andrew (normal): Tem a chave da portaria aqui. A gente pode abrir. A gente pode só... abrir.
+Ashley (normal): Então vamos ver.
+
+// --------------------------------------------------------------- portaria
+
+== terreo_chega ==
+* A portaria. É a primeira chuva que você vê inteira em dois meses, sem uma tábua na frente.
+Ashley (normal): Tá tudo igual.
+Andrew (normal): Tá tudo vazio.
+
+== corrente_ve ==
+* Porta de vidro. Do outro lado, a rua. Dá para ver a padaria.
+* Uma corrente grossa passa pelos dois puxadores. Nenhuma chave do molho serve no cadeado.
+Andrew (normal): Os soldados trancaram a gente aqui.
+[som: corrente]
+* Você puxa. A corrente desliza no seu lado do vidro.
+* No seu lado.
+Andrew (assustado): Ley... Essa corrente tá do lado de dentro.
+Ashley (normal): É.
+
+== corrente ==
+* A corrente. Do lado de dentro.
+
+== nunes_chega ==
+[som: carro]
+* Dois faróis atravessam o vidro e param em cima de vocês.
+Ashley (assustado): Andy. Sai da luz.
+[som: porta_carro]
+* Tarde demais.
+[imagem: nunes_porta]
+Nunes (assustado): Tem... Meu Deus. Tem gente aí.
+Nunes (normal): Sargento Nunes, desaparecidos. Eu passo nesta rua faz três semanas. Este prédio nunca teve uma luz acesa.
+Nunes (normal): Uma família do 304 fez uma ocorrência. Disseram que tinha ficado gente. Ninguém acreditou neles.
+Nunes (bravo): Quem botou essa corrente aí?
+[se: lembra dia12]
+- "Os moradores. Eles votaram."
+[fim se]
+- "Eu não sei. Ela tá do lado de dentro."
+- "O exército."
+
+== nunes_corrente_verdade ==
+[imagem: nunes_porta]
+Nunes (triste): Votaram.
+* Ela anota a palavra e fica olhando para ela, no papel molhado.
+
+== nunes_corrente_nao_sei ==
+[imagem: nunes_porta]
+Nunes (normal): Eu tô vendo de que lado ela tá, moço. É isso que me preocupa.
+
+== nunes_corrente_mentira ==
+[imagem: nunes_porta]
+Nunes (normal): O exército tranca pelo lado de fora, moço.
+
+== nunes_irene ==
+[imagem: nunes_porta]
+Nunes (assustado): Tem uma senhora aí atrás. Senhora! A senhora tá me ouvindo?
+* A chuva bate no vidro.
+Ashley (sorrindo): Ela tá dormindo. Dorme feito pedra.
+* A sargento olha por tempo demais. Depois olha para você, e não para a Ashley.
+
+== nunes_quantos ==
+[imagem: nunes_porta]
+Nunes (normal): Quantas pessoas tem aí dentro? Vivas, eu digo.
+- "Quatro. E uma que não."
+- "Só nós dois."
+
+== nunes_quantos_verdade ==
+[imagem: nunes_porta]
+Nunes (triste): E uma que não.
+* Ela tira o quepe. A chuva cai no rosto dela por uns segundos. Ela põe de volta.
+
+== nunes_quantos_mentira ==
+[imagem: nunes_porta]
+[se: corpo=usar]
+Nunes (desvia): Dois. E a senhora aí atrás, que tá dormindo, é o quê?
+[fim se]
+[se: não corpo=usar]
+Nunes (desvia): Engraçado. Tem uma senhora que eu procuro faz um mês. Irene Prado. A filha liga toda terça.
+[fim se]
+* Você não diz nada. É uma resposta.
+
+== policia ==
+[imagem: nunes_porta]
+Nunes (normal): Moço. Olha pra mim. Não pra ela.
+Nunes (normal): O que aconteceu aí dentro?
+* A Ashley segura a barra da sua camisa. Com dois dedos, como quando tinha cinco anos.
+- Contar a verdade. Pedir para sair.
+- Dizer que está tudo bem.
+- Dizer que foi o velho do 302.
+
+== policia_verdade ==
+Andrew (chorando): A gente tá sozinho faz sessenta dias. Tem uma senhora morta no 204. E eu acho que eu prendi uma pessoa. Eu não lembro.
+Andrew (chorando): Tira a gente daqui. Por favor.
+[imagem: nunes_porta]
+Nunes (triste): Eu vou. Respira. Eu vou.
+Nunes (normal): Vou buscar um alicate que dê conta disso, e uma ambulância. Vocês vão pra triagem. Quarenta dias, cada um num quarto, até saberem que tá tudo certo.
+Ashley (assustado): Cada um?
+Nunes (normal): É o protocolo, meu bem.
+[imagem: fim]
+* Os dois dedos soltam a sua camisa.
+Nunes (normal): Antes de amanhecer eu tô aqui de novo. Fiquem juntos até lá.
+[som: carro]
+* O carro vai embora. A Ashley continua olhando para o lugar onde ele estava.
+Ashley (vazio): Quarenta dias.
+
+== policia_mentira ==
+Andrew (sorrindo): Tá tudo bem, moça. A gente só quer ficar em casa.
+Nunes (normal): Você tá tremendo.
+Andrew (desvia): Tá frio.
+[imagem: nunes_porta]
+* Ela encosta a mão no vidro, do lado dela. Um vidro de distância da sua.
+[se: mentiras]
+Nunes (triste): Você mente muito mal. Na sua idade, isso é bom sinal.
+[fim se]
+Nunes (normal): Eu volto antes de amanhecer, com um alicate que dê conta disso. Não é um pedido.
+[som: carro]
+* O carro vai embora.
+[imagem: fim]
+Ashley (sorrindo): Você foi ótimo. Eu quase acreditei.
+
+== policia_culpar ==
+Andrew (vazio): Foi o velho do 302. Ele trancou todo mundo. Ele fez alguma coisa com a síndica.
+* Sai fácil. Cada mentira já vem com a próxima pronta.
+Nunes (assustado): Ele tá armado?
+Ashley (chorando): A gente escuta ele de noite. Por favor.
+* A Ashley está chorando. Lágrima de verdade. Ela sabe fazer isso desde os seis.
+[imagem: nunes_porta]
+Nunes (bravo): Não cheguem perto dele. Eu volto antes de amanhecer, com mais gente.
+[som: carro]
+[imagem: fim]
+* O carro vai embora. A Ashley enxuga o rosto com as costas da mão, como quem limpa a boca depois de comer.
+Ashley (sorrindo): Pronto.
+
+== c2_voltar_fala ==
+Ashley (normal): Vamos pra casa, Andy.
+
+== correio ==
+* As caixas de correio. A do 301 está entupida: contas, um folheto de pizza e um envelope com a letra do pai.
+* Na do 302 tem uma carta só. "Para Antônio Silva. URGENTE", sublinhado três vezes.
+
+== correio_depois ==
+* As outras estão vazias. Na do 204 tem um biscoito embrulhado em guardanapo: "para o carteiro".
+
+== ata ==
+* "A favor: 9. Contra: 3."
+* Nove pessoas acharam que era a coisa certa. Provavelmente dormiram bem.
+
+== interfone_portaria ==
+* Doze botões. O do 301 é o mais gasto. Alguém apertou muito, daqui de baixo.
+* O de vocês estava mudo.
+
+== elevador ==
+* Parou entre dois andares no Dia 3. Alguém desenhou um sorriso na poeira da grade.
+
+== balcao ==
+* O balcão do porteiro. Ele foi embora no Dia 2 e esqueceu a marmita. Você olha. Claro que olha. Vazia.
+
+== sofa_portaria ==
+* Um sofá em que ninguém nunca sentou. Ainda está com o plástico.
+
+== cadeira_rodas ==
+* A cadeira de rodas do 501. Vazia. Você decide que ele melhorou.
+
+== irene_portaria ==
+* De longe, parece que ela está esperando alguém. De perto, também.
+
+== porta_porao ==
+* Porta de ferro. Uma das chaves tem a etiqueta PORÃO. Do outro lado, uma corrente de ar e água pingando.
+Ashley (assustado): Hoje não.
+* Você demora a entender o que tem de errado na voz dela. É medo. Medo mesmo, sem plateia.
+
+// ------------------------------------------------------------- 302 e 304
+
+== c2_302_amigo ==
+[som: destranca]
+Silva (assustado): Menino! Eu ouvi a madeira quebrar e me enfiei no guarda-roupa.
+Silva (normal): Entra. Traz a menina. Eu ponho mais dois pratos.
+
+== c2_302_frio ==
+Silva (normal): Fala daí mesmo. A porta fica fechada.
+Silva (normal): Meu rádio morreu. Com rádio a gente ia saber o que tá acontecendo lá fora. Me arruma pilha e eu abro.
+Silva (desvia): O 304 tinha criança. Criança tem brinquedo. Brinquedo tem pilha.
+
+== c2_302_espera ==
+Silva (normal): Trouxe pilha? Então tá. Eu não vou a lugar nenhum.
+
+== c2_302_pilhas ==
+Silva (assustado): Pilha? Da grande?
+Silva (sorrindo): Entra. Antes que eu mude de ideia.
+
+== c2_302_roubado ==
+* Você bate. Do outro lado, alguém arrasta um móvel e encosta na porta.
+* Ele não diz nada. Dá para escutar ele respirando baixinho, tentando não respirar.
+Ashley (normal): Vem, Andy. Ele já deu o que tinha.
+
+== silva302_pede ==
+* A mesa está posta para três. Ele já tinha deixado posta.
+Silva (normal): Se vocês acharem pilha grande, traz. Esse rádio pegava até o Paraguai. O 304 tinha criança, criança tem brinquedo.
+
+== silva302_1 ==
+Silva (normal): O moço do 303? Heitor. Educado. Segurava o elevador pra mim. Um dia sumiu, e apareceram as tábuas.
+Silva (desvia): Eu ouvi martelo naquela madrugada. Batida certinha, sem errar uma. Achei que era soldado.
+* Você põe as mãos embaixo da mesa.
+
+== silva302_2 ==
+Silva (triste): Eu votei contra a corrente, sabia? Fui eu, o moço do 303, e...
+Silva (normal): E você, menino. Você levantou a mão do nosso lado. Não lembra?
+Andrew (chorando): ...Não.
+Silva (normal): Pois levantou. E deixou levantada até a sua irmã puxar o seu braço pra baixo.
+
+== silva302_3 ==
+Silva (normal): Quatro filhos eu criei. Os quatro foram embora. É pra isso que serve, meu filho.
+Silva (triste): A gente cria pra ir. Quem te criou pra ficar te criou errado.
+
+== silva_carta ==
+* Você entrega o envelope. Ele reconhece a letra antes de pegar.
+Silva (chorando): Marina.
+* "Pai, atende o telefone. Eu vou aí te buscar nem que seja a pé."
+* Ele lê de pé. Senta e lê de novo. Dobra, guarda no bolso da camisa e fica com a mão em cima.
+Silva (chorando): Eu achei que ela tinha esquecido.
+Silva (sorrindo): Amanhã eu desço pra esperar. De barba feita.
+
+== radio302_sem ==
+* Um rádio de pilha, sem pilha.
+
+== radio302_desiste ==
+* Você desliga. O Sr. Silva finge que não ficou desapontado.
+
+== radio302_depois ==
+* "...podem sair. Repetindo..." O Sr. Silva abaixou o volume, mas não desligou.
+
+// frequência, barra, texto. A última é a que importa.
+== radio_estacoes ==
+* 94.1 | ...missa das sete, direto da catedral. Reprise do dia vinte e quatro de dezembro. Oremos...
+* 99.3 | ...leve três, pague dois! Só até domingo! Leve três, pague dois! Só até domingo! Leve...
+* 102.7 | ...zona liberada desde o trigésimo dia. Quem ainda estiver em casa pode sair. Repetindo...
+
+== radio_ouve ==
+* "...liberada desde o trigésimo dia. Moradores que ainda estejam em casa podem sair. Repetindo."
+* Ninguém fala nada. A mesma voz gravada repete mais duas vezes, sem cansar.
+Silva (triste): Trinta. E hoje é sessenta e um.
+Andrew (assustado): A gente tá livre faz um mês.
+Silva (normal): A gente tá trancado faz um mês, filho. É diferente. Dessa vez fomos nós.
+[se: ashley_junto]
+* Você olha para a Ashley. Ela não está surpresa.
+Ashley (desvia): Rádio fala qualquer coisa.
+[fim se]
+* O Sr. Silva põe arroz no seu prato até transbordar. Ninguém reclama.
+
+== estante302 ==
+* Livros de pescaria e uma coleção de selos. O espaço de um porta-retratos, sem poeira em volta. Ele anda com esse pela casa.
+
+== retratos302 ==
+* Quatro crianças. Depois quatro adultos. Depois quatro cartões de Natal.
+
+== mesa302 ==
+* Pratos de verdade, talher dos dois lados. Você tinha esquecido que garfo tem lado.
+
+== ap304_chega ==
+[som: chave]
+* A chave da Dona Irene gira macio. Cheiro de talco e de cachorro.
+* Eles arrumaram as camas antes de fugir.
+
+== camas304 ==
+* Duas camas feitas. No travesseiro do menor falta um bicho de pelúcia. Dá para ver o lugar dele.
+
+== mapa304 ==
+* Um mapa do tesouro em giz de cera. O prédio inteiro, com um X no porão.
+* "Primeiro o SOL. Depois o MAR. Depois o CARRO DE BOMBEIRO. Aí o chão abre."
+Andrew (sorrindo): O pai deles era o zelador. O menino devia descer junto.
+
+== brinquedos304 ==
+* Um baú de brinquedos. Um robô ainda pisca um olho quando você aperta a barriga dele.
+* "EU. SOU. SEU. AMIGO", ele diz, cada vez mais devagar.
+Andrew (vergonha): Desculpa.
+
+== brinquedos304_depois ==
+* O robô não diz mais nada. Você se sente mal por um robô.
+
+== carta304 ==
+* Um bilhete, na altura dos olhos de um adulto.
+* "DIA 22. Se alguém ler: fomos pelo porão, pela galeria do esgoto. Sai na praça. Levamos as crianças e o Farofa."
+* "Batemos em todas as portas. No 301, a menina disse que o irmão dela não queria ir. Tomara que ele mude de ideia. Cláudia."
+[se: ashley_junto]
+Andrew (assustado): Eles bateram na nossa porta. Você disse que EU não queria ir.
+Ashley (normal): Você tava dormindo. Eu respondi por você.
+Ashley (normal): De madrugada, por um cano, com duas crianças e um cachorro. Eles iam morrer, Andy.
+Andrew (triste): E se não morreram?
+* Ela não tem resposta. Dá para ver que é a primeira vez que pensa nisso.
+[fim se]
+[se: não ashley_junto]
+Andrew (assustado): Eu não queria ir? ...Ninguém me perguntou.
+[fim se]
+
+== carta304_depois ==
+* "...a menina disse que o irmão dela não queria ir."
+
+== tigela304 ==
+* Uma tigela com nome: FAROFA. A coleira está do lado, aberta.
+* Ninguém tira a coleira de um cachorro antes de fugir. A não ser que o barulho da plaquinha fosse um problema.
+Andrew (normal): Então foi por isso que ele parou de latir. Pediram pra ele ficar quieto.
+
+== tigela304_depois ==
+* A tigela do Farofa. Ele lambeu tudo antes de ir.
+
+== presente304 ==
+* Um embrulho com laço. "Para o Caio, que faz 6 no Dia 40. NÃO ABRIR ANTES."
+* Você não abre.
+
+// ------------------------------------------------------------- a Ashley
+
+== ash_corredor ==
+Ashley (normal): Parece maior sem as tábuas.
+
+== ash_ap303 ==
+Ashley (desvia): Ele marcava os dias. Igual a gente marcava a altura na porta.
+
+== ash_escada ==
+Ashley (normal): Se travar tudo, a gente sai, respira e entra de novo. Você fica nervoso e empurra errado.
+
+== ash_andar2 ==
+[se: não luz2]
+Ashley (assustado): Não aponta isso pra minha cara.
+[fim se]
+[se: luz2]
+Ashley (normal): Agora todo mundo sabe que a gente tá aqui.
+[fim se]
+
+== ash_ap204 ==
+Ashley (normal): A casa dela cheira a chá. A nossa cheira a gente.
+
+== ash_terreo ==
+Ashley (normal): Não encosta no vidro. Deixa marca.
+
+== ash_ap304 ==
+Ashley (desvia): Eles pintaram o quarto da cor que as crianças queriam. Olha. Que estranho.
+
+== ash_ap302 ==
+Ashley (normal): Ele me olha como se eu fosse de vidro. Ou de faca.
+
+== ash_conversa ==
+Ashley (normal): Fala.
+[se: não t_heitor]
+- "Você conhecia o cara do 303?"
+[fim se]
+[se: não t_pai]
+- "Você sente falta deles?"
+[fim se]
+[se: não t_voz]
+- "Com quem você fala de madrugada?"
+[fim se]
+- "Nada. Vamos."
+
+== ash_heitor ==
+Ashley (normal): Ele estudava com você. Usava cachecol no calor. Você falava dele no jantar.
+Andrew (assustado): Eu não lembro de ninguém.
+Ashley (normal): Você esquece as coisas que doem. Eu guardo pra você.
+Ashley (desvia): Alguém tem que guardar.
+
+== ash_pai ==
+Ashley (normal): Dela, não. Do pai, às terças.
+Andrew (normal): Por que terça?
+Ashley (triste): Era o dia em que ele dizia que ia comprar pão e me levava junto. A gente só dava a volta no quarteirão.
+* Você nunca soube disso.
+
+== ash_voz ==
+Ashley (desvia): Com alguém que escuta.
+Andrew (triste): Eu escuto.
+Ashley (normal): Você obedece. É diferente.
+* Ela diz com carinho. É isso que assusta.
+
+== ash_quieta ==
+* Ela está contando os degraus, baixinho. Quando percebe que você ouviu, começa de novo do um.
+
+== ash_nada ==
+Ashley (normal): Tá.
+
+// ------------------------------------------------------------ de volta ao 301
+
+== c2_casa_chega ==
+[som: destranca]
+* O 301. Você nunca tinha reparado que essa porta tranca dos dois lados.
+[se: corpo=cobrir]
+* A Ashley põe duas latas de pêssego na mesa. Você não viu quando ela pegou.
+Ashley (normal): Ela deixou pra gente. Tava escrito.
+Andrew (triste): Eu falei só as chaves.
+Ashley (normal): Eu sei o que você falou.
+[fim se]
+[se: policia=verdade]
+Ashley (normal): Quarenta dias, Andy. Você contou quantas horas são?
+Andrew (triste): É só até eles terem certeza.
+Ashley (triste): O pai também falou "é só até".
+[fim se]
+[se: policia=mentira]
+Ashley (sorrindo): Ela não volta. Ninguém volta.
+Andrew (desvia): É.
+[fim se]
+[se: policia=culpar]
+Ashley (sorrindo): Eles vão chegar e vão direto no 302. E a gente vai estar dormindo.
+Andrew (vazio): A gente vai estar dormindo.
+[fim se]
+Ashley (normal): Deita um pouco. Eu fico acordada.
+
+== c2_dormir ==
+* Você deita de roupa. A Ashley senta no chão, encostada na sua cama, e estica a mão para cima sem olhar.
+Ashley (normal): Se você dormir primeiro, eu conto.
+Andrew (fechado): Conta o quê?
+Ashley (normal): Você.
+* Você quer perguntar. Não dá tempo.
+
+// --------------------------------------------- a Ashley, de madrugada
+
+== ley_inicio ==
+* DIA 62. TRÊS DA MANHÃ.
+* Catorze, quinze, dezesseis respirações sem tropeçar. Ele dormiu.
+* Você solta os dedos dele um por um. Ele resmunga o seu nome. Isso devia bastar.
+Ashley (desvia): Debaixo da minha cama. Rápido.
+
+== ley_cama_ashley ==
+[som: papel]
+* Vinte e nove desenhos. Embaixo deles, os dois papéis de hoje.
+* O primeiro você arrancou da parede do 303 antes que ele entrasse. Nem leu. Só viu o nome dele e puxou.
+* Agora você lê.
+* "MOCHILAS: 3. Eu, o Andrew e a irmã dele."
+Ashley (assustado): ...
+* A irmã dele.
+* Dia 23. Você ouviu os dois cochichando no corredor. Ouviu "mochila". Ouviu "quatro da manhã". Não ficou para ouvir o resto.
+* Você arrastou os móveis para a escada, sozinha, chorando, com a mão cheia de farpa. Depois acordou ele, disse que o 303 estava doente, e pôs o martelo na mão dele.
+Ashley (chorando): Três. Eram três. Ele ia me levar.
+* O segundo papel é a folha do caderno. A velha viu tudo, lá da escada.
+* "DIA 23. A menina do 301 fez uma barricada de madrugada. De manhã o irmão pregou a porta do moço do 303. O menino não piscava. Eu devia ter subido. Fiquei com medo dela."
+* Medo de você. Uma senhora de oitenta anos.
+Ashley (vazio): Se ele ler isso, acabou.
+- Rasgar os dois.
+- Deixar na mesa da sala, para ele achar.
+- Dobrar e guardar no bolso.
+
+== ley_rasgar ==
+[som: rasga]
+* Em quatro. Em oito. Em pedaços tão pequenos que dava para engolir. Você pensa nisso a sério por um segundo.
+Ashley (normal): Nunca teve papel nenhum.
+* Os pedaços vão para a lixeira da cozinha. Um cai no caminho. Você não vê.
+
+== ley_deixar ==
+* Você vai até a sala sem fazer barulho. Alisa os papéis na mesa, em cima do bilhete da mãe.
+Ashley (chorando): Lê. Fica bravo. Só não vai embora.
+* É a coisa mais corajosa que você já fez. Você odeia.
+
+== ley_guardar ==
+* Dobra no meio. De novo. Cabe na palma da mão.
+Ashley (normal): Um dia eu conto.
+* Você já disse isso sobre outras coisas.
+
+== ley_cama_depois ==
+* Vinte e nove desenhos. Falta o de ontem. Ele estava sorrindo, e você não quis desenhar.
+
+== ley_andrew ==
+* Ele dorme de barriga para cima, com a mão aberta no lugar onde estava a sua.
+
+== ley_senta ==
+* Ele está com frio. Você puxa a coberta até o queixo dele.
+Ashley (normal): Sonha comigo.
+* Não é um pedido.
+
+== ley_janela ==
+* Nenhum farol. Ainda. Antes de amanhecer, ela disse.
+
+== ley_desenhos ==
+* Dois olhos no escuro. Você nunca mostrou para ele. Ele viu, e fingiu que não. Vocês são bons nisso.
+
+== ley_tv ==
+* Ele acha que é chiado. Se você ficar bem perto, dá para ouvir a contagem. Quatro, e começa de novo.
+
+== ley_telefone ==
+* Tinha outra mensagem. Do Dia 2. "Ley, é a mãe. Eu sei que é você que escuta primeiro. Deixa o seu irmão em paz."
+* Você apagou. Não ia ajudar ninguém.
+
+== ley_estante ==
+* "Quando Ir Embora". Você leu antes da mãe. Sublinhou umas partes para ela.
+
+== ley_bilhete ==
+* "Andrew, não deixa ela decidir tudo por v". Foi você que arrancou o fim da folha. Ficou melhor assim.
+
+== ley_sofa ==
+* A chave do quarto dos pais ficou aqui dois meses. Você sabia. Queria ver quanto tempo ele levava.
+
+== ley_interfone ==
+* Você cortou o fio no Dia 16. Ele estava gastando o dedo.
+
+== ley_porta_frente ==
+* Trancada. Você confere três vezes. Quatro seria exagero.
+* Quatro.
+
+== ley_porta_pais ==
+* O perfume dela. Você derramou o vidro inteiro no tapete, no Dia 1. Para ele não perceber que ela tinha levado o outro.
+
+== ley_geladeira ==
+* Vazia. Quando ainda tinha comida, você dizia que já tinha comido e punha a sua metade no prato dele.
+* Isso ele também não sabe.
+
+== ley_mesa_cozinha ==
+* A quarta cadeira está na escada, com a sua fita. Era a sua. Você não queria usar a de mais ninguém.
+
+== ley_fogao ==
+* O arroz dele é a primeira coisa de que você lembra de ter gostado.
+
+== ley_calendario ==
+* Ele desenhou um coração no seu aniversário. Você arrancou os outros meses. Pode ser janeiro para sempre.
+
+== ley_armario_cozinha ==
+* O sal. Você lambeu o dedo no Dia 58. Não recomenda.
+
+== ley_lixo ==
+* Nada seu aqui.
+
+== ley_pia ==
+* Você se olha. O reflexo chega um pouco antes.
+
+== ley_banheira ==
+* A água guardada faz um desenho. Parece um olho. Não parece. Parece.
+
+== ley_privada ==
+* Não.
+
+== ley_foto_familia ==
+* A mãe você riscou primeiro. O pai foi mais difícil. Na foto ele já está quase pedindo desculpa.
+
+== ley_bau ==
+* Você achou a lata no Dia 40. Pôs de volta. Queria que fosse ele.
+
+== ley_armario_pais ==
+* Você cabe aqui dentro. Já testou.
+
+// ----------------------------------------------------- o sonho do Andrew
+
+== sonho2_inicio ==
+* DIA NENHUM.
+* Um corredor que não é o seu. Três portas vermelhas. Você está descalço.
+Entidade: Andrew. Finalmente. A sua irmã fala tanto de você.
+Andrew (assustado): Quem é você?
+Entidade: Eu não minto. Já é mais do que vocês dois podem dizer.
+Entidade (sorrindo): Ela está atrás de uma destas portas. Feliz. Ache três vezes.
+Entidade (sorrindo): Você vai errar. Você sempre escolhe a que chora.
+
+== sonho_risada ==
+[som: riso]
+* Você encosta o ouvido. Alguém está rindo lá dentro. Uma risada solta, de barriga. Você demora a reconhecer.
+- Abrir.
+- Tirar a mão da maçaneta.
+
+== sonho_choro ==
+[som: respira]
+* Você encosta o ouvido. Ela está chorando. Baixinho, do jeito que chora quando quer que só você escute.
+- Abrir.
+- Tirar a mão da maçaneta.
+
+== sonho_nome ==
+[som: sussurros]
+* Você encosta o ouvido. "Andy. Andy. Andy." A voz dela, sem parar, como quem chama um cachorro.
+- Abrir.
+- Tirar a mão da maçaneta.
+
+== sonho_errou ==
+[som: impacto2]
+* Um quarto vazio. Uma cama pequena. O som para assim que você entra.
+Entidade (sorrindo): De novo.
+
+== sonho_acertou1 ==
+* Ela está de costas, no meio de um quarto com sol. Vai se virar.
+* A porta fecha antes.
+Entidade: Uma.
+
+== sonho_acertou2 ==
+* Uma cozinha clara. Dois pratos na mesa. Nenhum dos dois é o seu.
+Entidade: Duas.
+
+== sonho_feliz ==
+[imagem: sonho_feliz]
+* Um apartamento com janela. Janela mesmo, com rua atrás. Plantas. Ela lembrou de regar as plantas.
+* A Ashley está rindo de alguma coisa que alguém falou. Tem cor no rosto dela.
+* Você chama. Ela não está ignorando você. Ela só não está esperando ninguém.
+Andrew (chorando): Ley. Ley, eu tô aqui.
+Entidade: Isto é o que você mais teme, Andrew.
+Entidade: Não é ela morrer. É ela ficar bem.
+Andrew (vazio): ...
+Entidade (sorrindo): Se ela não precisar de você, o que sobra aí dentro?
+* Você procura a resposta. Abre todas as gavetas.
+
+== retrato_sonho ==
+* Um retrato seu. A moldura está no lugar. O rosto, não.
+
+// -------------------------------------------------------------- Dia 62
+
+== acorda2 ==
+* DIA 62. QUATRO DA MANHÃ.
+* Você acorda gritando o nome dela.
+[imagem: abraco_dele]
+Andrew (chorando): Não vai. Não vai. Fala que você não vai.
+Ashley (assustado): Eu tô aqui. Andy, olha. Eu tô aqui.
+* Você aperta tanto que ela fica sem ar. Ela não reclama. Ela espera por isso desde os cinco anos.
+Ashley (normal): O que foi que você viu?
+Andrew (chorando): Você. Feliz.
+* Ela para de respirar por um segundo.
+[imagem: fim]
+Ashley (triste): ...Que pesadelo horrível.
+* Ela levanta para buscar água. Você fica olhando para a porta até ouvir os passos dela na sala.
+
+== c2_ashley_quarto ==
+Ashley (normal): Vai lavar o rosto, Andy.
+
+== c2_porta_revela ==
+* Agora não. Ela está acordada, e está quieta demais.
+
+== revela_papel ==
+[se: pagina=deixar]
+* Na mesa, dois papéis alisados com a mão, lado a lado. Foram postos ali para você.
+[fim se]
+[se: pagina=rasgar]
+* No chão, um pedacinho de papel. Mais adiante, outro. A trilha vai até a lixeira.
+* Você monta tudo na mesa, pedaço por pedaço. Você é bom nisso.
+[fim se]
+[se: pagina=guardar]
+* O casaco dela está no encosto da cadeira. Tem um papel dobrado saindo do bolso. Você só ia guardar direito.
+[fim se]
+[som: papel]
+* "MOCHILAS: 3. Eu, o Andrew e a irmã dele."
+* "DIA 23. A menina do 301 fez uma barricada de madrugada. De manhã o irmão pregou a porta do moço do 303. O menino não piscava."
+* Você lê três vezes. A sua mão já sabia desde a primeira.
+
+== revela ==
+Ashley (normal): Eu ouvi "mochila". Eu ouvi "quatro da manhã". Eu achei que era só você.
+Andrew (chorando): Eram três, Ley.
+Ashley (chorando): Eu sei. Eu sei agora.
+[se: não pagina=deixar]
+Andrew (bravo): E ia me contar quando?
+Ashley (desvia): Quando não fizesse mais diferença.
+[fim se]
+Andrew (chorando): A gente podia ter saído no Dia 23. Um homem ficou trinta e oito dias atrás de uma porta que EU preguei.
+Ashley (chorando): Eu só pedi. Quem pregou foi você.
+* Ela tapa a boca com a mão. Mas já saiu.
+Ashley (chorando): Andy. Se você me deixar, eu...
+- Abraçar ela antes que termine.
+- "Não termina essa frase."
+
+== revela_consola ==
+* Você abraça ela antes de ouvir o resto. É mais fácil. Sempre foi.
+Andrew (triste): Shh. Passou. Eu tô aqui.
+Ashley (chorando): Você não vai embora?
+Andrew (vazio): Eu não vou embora.
+* Em algum lugar dentro de você, alguém prega uma porta. Quatro batidas, sem errar nenhuma.
+
+== revela_confronta ==
+Andrew (bravo): Não termina essa frase. Você fala isso desde os oito anos.
+Andrew (chorando): Eu tenho vinte e dois, Ley. Eu não sei de que música eu gosto. Eu só sei o que te acalma.
+Ashley (chorando): ...
+* Ela encolhe. Fica do tamanho que tinha quando a mãe esquecia de voltar. Não é teatro. Você quase queria que fosse.
+Ashley (chorando): Não grita comigo. Eu não sei ficar sozinha. Ninguém me ensinou.
+Andrew (triste): Ninguém me ensinou também.
+
+== c2_final ==
+[som: carro]
+* Um farol varre as tábuas da janela, de ponta a ponta. Vai embora.
+Andrew (normal): Ela volta antes de amanhecer.
+[se: policia=verdade]
+Ashley (normal): Eu sei. Quarenta dias.
+[fim se]
+[se: não policia=verdade]
+Ashley (normal): Eu sei. E aí a gente explica o quê?
+[fim se]
+Andrew (normal): O plano dizia porão, esgoto, rua.
+Ashley (assustado): Por lá, não.
+Andrew (normal): Por que não?
+[se: pacto=aceitar]
+* Ela olha para a palma da mão. A marca da cera ainda está lá.
+[fim se]
+[se: não pacto=aceitar]
+* Ela olha para os próprios pés, como se ainda estivessem sujos.
+[fim se]
+Ashley (vazio): Porque eu já sonhei com lá.

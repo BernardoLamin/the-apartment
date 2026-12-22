@@ -1,0 +1,497 @@
+// ROTEIRO DO CAPÍTULO 1 — pode editar e colar à vontade.
+//
+// == nome_da_cena ==           começa uma cena (não mude o nome: o código chama por ele)
+// Nome (expressão): fala       expressões: normal assustado sorrindo bravo triste vergonha fechado desvia chorando vazio
+// * texto                      narração, sem retrato
+// [imagem: nome]               ilustração de tela cheia (arquivo em public/assets/cenas); [imagem: fim] tira
+// [som: nome]                  som que toca junto com a próxima linha (arquivo em public/assets/som)
+// [se: condição] ... [fim se]  trecho que só aparece se a condição valer (exemplos em condicao.ts)
+// - texto                      opção de escolha (a ordem importa)
+// // texto                     comentário, não aparece no jogo
+
+== acordar ==
+* Tem um peso no colchão. Alguém sentou na beirada da cama.
+[imagem: ashley_perto]
+Ashley (normal): Andy.
+Ashley (normal): Andy. Acorda.
+Andrew (fechado): ...Que horas são?
+[imagem: fim]
+Ashley (desvia): Faz diferença?
+Ashley (triste): Tô com fome.
+Andrew (triste): Eu sei, Ley.
+Ashley (normal): Três dias. Você contou? Eu contei.
+Andrew (normal): Vou olhar a geladeira de novo.
+Ashley (sorrindo): Isso. Você sempre dá um jeito.
+
+== geladeira ==
+* A luz da geladeira nem acende mais. Prateleiras limpas. Limpas demais.
+Ashley (normal): Vazia.
+Andrew (triste): Vazia.
+Ashley (desvia): Você ficou me olhando dormir ontem. Era culpa? Você comeu alguma coisa sem mim?
+Andrew (assustado): Quê? Não. Claro que não.
+Ashley (sorrindo): Tô brincando.
+Ashley (normal): Você é o único que eu tenho, Andy. Você sabe disso, né?
+Andrew (vergonha): Sei.
+Ashley (normal): Então acha alguma coisa. Eles deviam esconder comida em algum canto. Eles escondiam tudo.
+
+== geladeira_depois ==
+* Vazia. Abrir de novo não vai mudar isso.
+
+== bilhete_mae ==
+* A letra da mãe, reta como lista de mercado.
+* "Fomos buscar remédio. Vocês já são adultos. Se virem."
+* No verso, mais fraco, como se ela tivesse desistido no meio:
+* "Andrew, não deixa ela decidir tudo por v"
+Andrew (triste): ...Quem escreve "se virem" pros próprios filhos?
+
+== telefone ==
+* A luz da secretária eletrônica pisca. Uma mensagem, do Dia 0.
+* "Oi... sou eu. Andrew, cuida da sua irmã. Você é o homem da casa."
+* "Se faltar comida, tem o baú do nosso quarto. A combinação é o ano em que a gente virou quatro."
+* "A chave do quarto a sua mãe... ah, você sabe como ela é, sempre perdia naquele sofá. Olha, eu..."
+* "Eu sinto muito." Clique.
+Andrew (desvia): O ano em que a gente virou quatro.
+
+== telefone_depois ==
+* "...o ano em que a gente virou quatro. (...) sempre perdia naquele sofá. (...) Eu sinto muito." Clique.
+
+== calendario ==
+* O calendário parou em 2012. Janeiro tem um dia circulado de vermelho, com um coração:
+* "LEY FAZ 20 ANOS!!! não esquece dessa vez"
+Andrew (normal): Fui eu que lembrei. Os dois esqueceram.
+
+== sofa_nada ==
+* Afundado no lugar do pai. Migalhas de sessenta dias atrás.
+
+== sofa_chave ==
+* Você enfia a mão entre as almofadas. Migalhas, uma moeda, um grampo de cabelo.
+* E metal frio. Uma chave enferrujada.
+
+== porta_pais_trancada ==
+* O quarto dos pais. Trancado desde o Dia 0.
+Andrew (normal): Eles trancaram a porta antes de sair "buscar remédio".
+
+== porta_pais_abre ==
+* A chave emperra, reclama, e gira.
+* O cheiro do perfume dela ainda está aqui.
+
+== armario_pais ==
+* Só cabides. Eles levaram os casacos de inverno.
+* A quarentena começou no verão.
+Andrew (assustado): Eles sabiam que não iam voltar.
+
+== foto_familia ==
+* Uma foto rasgada em nove pedaços, dentro da moldura. Alguém rasgou e depois guardou mesmo assim.
+
+== foto_colada ==
+[imagem: foto_familia]
+* Os quatro na praia. O rosto da mãe e o do pai foram riscados de caneta até furar o papel.
+* Só dois rostos ficaram inteiros: o seu e o dela.
+[imagem: fim]
+* Atrás, com letra de criança: "NÓS. 1999. a mamãe disse que o ano que vem a gente volta."
+Andrew (triste): A gente nunca voltou.
+
+== foto_depois ==
+* A foto da praia, colada com fita. Dois rostos inteiros.
+
+== bau ==
+* Um baú com um cadeado de quatro números.
+
+== bau_vazio ==
+* Cobertores e uma mala vazia. Mais nada.
+
+== bau_errado ==
+* O cadeado não cede.
+
+== bau_abre ==
+* Clique.
+* Cobertores, uma mala vazia que ficou para trás, e no fundo...
+* Uma lata. Sem rótulo. Cheia.
+Andrew (sorrindo): Tem comida. Ley, tem...
+* Você se vira. Ela já está na porta. Você não ouviu ela chegar.
+Ashley (sorrindo): Eu sabia que você ia achar.
+Ashley (normal): É só uma?
+Andrew (triste): Só uma. É a última.
+* A lata é mais leve do que devia. O que você faz?
+- Dividir a lata, metade pra cada um.
+- Guardar pra amanhã.
+- Dizer que está estragada. Comer sozinho depois.
+
+== lata_dividir ==
+* Milho frio, com a mesma colher. Você conta os grãos sem querer.
+Ashley (sorrindo): Lembra quando a mãe esquecia da janta e você fazia arroz?
+Andrew (sorrindo): Queimava sempre.
+Ashley (normal): Eu comia mesmo assim. Porque era seu.
+* A sua metade era menor. Ela percebeu. Não comentou.
+
+== lata_guardar ==
+Andrew (normal): Se a gente comer agora, amanhã não tem nada.
+Ashley (triste): Eu tô com fome agora, Andy.
+Andrew (desvia): Amanhã. Eu prometo.
+Ashley (normal): Você aprendeu isso com ela, sabia? Guardar as coisas de mim.
+* Ela sai sem fazer barulho. Isso é pior do que gritar.
+
+== lata_mentir ==
+Andrew (desvia): Tá estufada. Estragada. Se comer, morre.
+Ashley (normal): ...
+Ashley (sorrindo): Ainda bem que você me avisou.
+* Você come no banheiro, com a torneira seca aberta para disfarçar o som.
+* Quando sai, tem uma colher limpa no chão, bem na frente da porta.
+
+== batida ==
+* Alguém bate na porta.
+Ashley (assustado): Não abre.
+Andrew (assustado): Ninguém bate aqui há duas semanas.
+Ashley (bravo): Por isso mesmo. Não abre.
+
+== porta_silva ==
+* Pelo olho mágico: um velho de suéter verde. O Sr. Silva, do 302.
+Silva (normal): Eu sei que tem gente. Escutei a lata cair.
+Andrew (desvia): O que o senhor quer?
+Silva (triste): Dormir, meu filho. Nove noites que eu não durmo. Eu ouço coisas na parede.
+Silva (normal): Sua mãe tomava calmante. Todo mundo no prédio sabia. Se ainda tiver, eu troco por comida.
+Silva (normal): Eu tenho arroz. Tenho feijão. Bate no 302, e vem sozinho.
+* Os passos dele se arrastam pelo corredor.
+Ashley (normal): Um velho sozinho. Com comida.
+Andrew (desvia): Não fala assim.
+Ashley (sorrindo): Assim como?
+
+== pia_nada ==
+* Sem água desde o Dia 41. O armarinho atrás do espelho tem escovas de dente. Quatro.
+
+== pia_calmante ==
+* Atrás do espelho, o frasco da mãe. Calmantes. Quase cheio.
+Andrew (normal): Ela foi embora e deixou isso. Então não era ela que precisava.
+
+== pia_sumiu ==
+* O frasco da mãe ficava atrás do espelho. Tem um círculo limpo na poeira.
+* Alguém pegou. Faz pouco tempo.
+Andrew (triste): ...Ley.
+
+== ashley_escondeu ==
+Andrew (normal): Ley. Os calmantes. Você pegou?
+Ashley (normal): Você ia sair com eles.
+Andrew (triste): Pra trocar por comida. Pra nós dois.
+Ashley (triste): O pai também ia só buscar remédio.
+Ashley (normal): Fala que você volta. Fala olhando pra mim.
+- "Eu volto. Eu sempre volto."
+- "Me dá isso, Ashley. Agora."
+
+== ashley_promete ==
+Andrew (vergonha): Eu volto. Eu sempre volto.
+Ashley (sorrindo): Eu sei. Eu só gosto de ouvir.
+* O frasco está quente. Ela segurou o tempo todo.
+
+== ashley_exige ==
+* Você nunca chama ela de Ashley.
+Ashley (assustado): ...
+Ashley (bravo): Toma. Vai lá. Vai ver se ele cuida de você.
+* O frasco bate no seu peito e cai. Você se abaixa para pegar.
+
+== porta_frente_fechada ==
+* A porta da frente. Do lado de fora ainda tem a fita do governo.
+Andrew (desvia): Não tenho motivo pra sair. Ainda.
+
+== porta_frente_sem_remedio ==
+Andrew (normal): Não adianta ir de mãos vazias. Ele quer os calmantes da mãe. Banheiro, talvez.
+
+== papel_corredor ==
+* Um aviso escrito à mão, com a letra tremida:
+* "MORO SOZINHO. NÃO ABRO PRA MENTIROSO. EU VI QUEM SAIU DESTE PRÉDIO E VI AS MALAS. — 302"
+
+== aviso_governo ==
+* "QUARENTENA TEMPORÁRIA. ALIMENTOS A CADA 3 DIAS. PERMANEÇA EM CASA. O ESTADO CUIDA DE VOCÊ."
+* Alguém riscou "cuida" com a unha.
+
+== porta_303 ==
+* Tábuas pregadas pelo lado de fora. Arranhões pelo lado de dentro.
+* Você encosta o ouvido. Silêncio. Do tipo que está segurando a respiração.
+
+== porta_304 ==
+* A família do 304 tinha um cachorro. No Dia 22, parou de latir.
+
+== escada_corredor ==
+* A escada. Os soldados empilharam tudo aqui antes de sumir.
+* Pelas frestas sobe um ar gelado, com cheiro de esgoto. Vem lá de baixo. Do porão.
+
+== silva_volta ==
+* A porta do 302 não abre de novo.
+
+== silva_inicio ==
+* Três trancas. A porta abre só o tamanho da corrente.
+Silva (normal): Trouxe?
+* Você balança o frasco. Os olhos dele vão junto.
+Silva (normal): Antes me responde umas coisas. Eu preciso saber quem mora na minha frente.
+Silva (normal): Cadê seus pais, menino?
+- "Foram embora. No primeiro dia."
+- "Estão dormindo."
+
+== silva_pais_verdade ==
+Silva (triste): Eu vi. De mala e tudo. Achei que vocês tinham ido junto.
+Silva (normal): Obrigado por não me fazer de bobo.
+
+== silva_pais_mentira ==
+Silva (bravo): Eu vi os dois saindo. De mala. Sessenta dias atrás.
+Silva (bravo): Mais uma dessas e eu fecho essa porta.
+
+== silva_ashley ==
+Silva (normal): E a menina? Sua irmã. Eu escuto ela falando de madrugada.
+Andrew (assustado): Falando? Com quem?
+Silva (normal): Eu ia perguntar pra você. Ela tá bem?
+- "Não. Faz três dias que ela não come direito."
+- "Ela morreu ontem."
+
+== silva_ashley_verdade ==
+Silva (triste): Três dias... Eu criei quatro filhos. Eu sei o que são três dias.
+
+== silva_ashley_mentira ==
+* Saiu fácil. Fácil demais.
+Silva (assustado): Meu Deus. Meu Deus, menino.
+* A corrente cai. Ele está chorando por alguém que está viva, do outro lado da parede.
+* A parede é fina.
+
+== silva_frasco ==
+Silva (normal): Quantos comprimidos tem aí?
+- "Tá quase cheio. Pode ficar com tudo."
+- "Só tem quatro."
+
+== silva_frasco_verdade ==
+Silva (sorrindo): Então hoje eu durmo.
+
+== silva_frasco_mentira ==
+* Você ainda está balançando o frasco. Vocês dois escutam.
+Silva (bravo): Quatro. Sei.
+
+== silva_aberta ==
+* Ele abre a porta. O apartamento dele é igual ao seu, só que arrumado. Um prato na mesa. Um só.
+* Duas sacolas de comida no chão, bem ali, ao alcance do braço.
+* Ele é velho. Está cansado. Ninguém veria.
+- Dividir. Trocar de forma justa, e chamar ele pra jantar.
+- Roubar. Empurrar a porta e levar tudo.
+- Ignorar. Devolver o silêncio e ir embora.
+
+== silva_fechada ==
+* A corrente fica no lugar. Ele empurra uma sacola pequena pela fresta e segura firme na alça.
+Silva (bravo): Isso é o que mentiroso leva. O frasco primeiro.
+- Aceitar a troca.
+- Puxar a sacola e correr.
+- Ir embora.
+
+== silva_dividir ==
+Andrew (normal): A gente divide. E o senhor... pode comer com a gente, um dia desses.
+Silva (triste): Faz tempo que ninguém me convida pra nada.
+* Ele divide o arroz no copo, grão por grão, e ainda põe um pouco a mais.
+Silva (normal): Menino. Abre o olho. Tem gente que se afoga e puxa quem tá do lado, sem nem querer.
+
+== silva_troca_pouca ==
+* O frasco vai, a sacola vem. Dá para dois pratos. Rasos.
+
+== silva_roubar ==
+* Você não lembra direito da ordem das coisas.
+* Lembra do ombro na porta. Do barulho que o corredor fez. Do frasco rolando.
+* Ele está sentado no chão, segurando o braço, olhando para você como se te conhecesse de criança.
+Silva (triste): Era só pedir.
+* Você já está correndo. As sacolas pesam. Não é o peso que incomoda.
+
+== silva_puxar ==
+* Você puxa. Ele não solta. A corrente estica, a porta bate no braço dele. Duas vezes.
+Silva (triste): Era só pedir.
+* Você já está correndo. A sacola pesa pouco. Não é o peso que incomoda.
+
+== silva_ignorar ==
+Andrew (triste): Desculpa. Eu não posso fazer isso.
+* Você nem sabe mais do que está falando. Da troca ou da outra coisa que passou pela sua cabeça.
+
+== volta_comida ==
+* Ashley está parada atrás da porta. No escuro. Há quanto tempo?
+Ashley (sorrindo): Você voltou.
+Andrew (normal): Eu trouxe comida.
+
+== volta_roubo ==
+* Ashley está parada atrás da porta. No escuro. Há quanto tempo?
+Ashley (normal): Eu ouvi.
+Andrew (assustado): Ley, eu não...
+Ashley (sorrindo): Shh. Tá tudo bem. Você fez isso por mim.
+* Ela limpa a sua mão com a barra do vestido. Devagar. Quase orgulhosa.
+[imagem: andrew_culpa]
+Andrew (vergonha): ...Foi por sobrevivência.
+Ashley (sorrindo): Claro que foi.
+
+== volta_nada ==
+* Ashley está parada atrás da porta. No escuro. Há quanto tempo?
+Ashley (normal): Cadê?
+Andrew (triste): Não deu.
+Ashley (triste): Não deu, ou você não quis?
+Ashley (normal): Depois de tudo que eu fiz por você.
+
+== volta_morta ==
+Ashley (normal): Uma coisa, Andy.
+Ashley (sorrindo): Quando foi que eu morri? Ontem de manhã ou ontem à noite?
+Andrew (assustado): ...Você ouviu.
+Ashley (sorrindo): Foi bonito. Você quase chorou.
+
+== volta_fim ==
+Ashley (normal): Se eu falar uma coisa, você não ri?
+Andrew (normal): Fala.
+Ashley (triste): Se você me deixar, eu morro aqui.
+[imagem: irmaos]
+Andrew (triste): Se eu for embora, quem vai cuidar de você?
+* Não foi isso que ela perguntou. Os dois sabem.
+Ashley (normal): Vem dormir.
+
+== cama_cedo ==
+* A sua cama. Dormir de barriga vazia dói mais do que ficar acordado.
+* O colchão afunda no meio. Faltam ripas no estrado. Você não lembra quando quebraram.
+
+== cama_dormir ==
+* Você deita. A cama dela range do outro lado do quarto.
+* Depois de um tempo, a respiração dela muda.
+
+== sonho_inicio ==
+* DIA NENHUM.
+* O chão é frio. Você conhece este lugar. Você já veio aqui trinta vezes.
+Ashley (normal): Eu voltei.
+
+== vela1 ==
+* CINCO ANOS. A mãe saiu para trabalhar. Você chorou até vomitar.
+* Uma mão pequena segurou a sua. "Eu tô aqui, Ley." E parou de doer.
+Ashley (sorrindo): Foi a primeira vez que funcionou.
+
+== vela2 ==
+* OITO ANOS. Ele ia brincar com outro menino.
+* Você mostrou o que ia fazer se ele fosse. Ele ficou.
+Ashley (desvia): Ele chorou mais do que eu.
+
+== vela3 ==
+* CATORZE ANOS. Você apagou a mensagem do celular dele antes que ele visse.
+* "Oi Andrew! Vem morar com a gente no fim do ano?"
+Ashley (normal): Ele nunca soube. Ele nunca precisa saber.
+
+== sonho_bueiro_cedo ==
+* Alguma coisa respira lá embaixo. Ainda não. Ela quer que você lembre primeiro.
+
+== entidade ==
+* As velas se apagam sozinhas. A escuridão abre os olhos.
+Entidade: Trinta noites, Ashley. E você ainda não contou para ele.
+Ashley (normal): Ele ia ficar com medo.
+Entidade: De mim?
+Ashley (desvia): ...De mim.
+Entidade: Eu não criei o monstro. Eu só abri a porta para ele sair.
+Ashley (triste): Você disse que tira a gente daqui.
+Entidade: Eu tiro. Os dois. Juntos. Para sempre, se você quiser essa palavra.
+Entidade: Mas vocês vão ter que fazer o que eu pedir. Uma vez.
+Ashley (normal): Fazer o quê?
+Entidade: Você nunca me perguntou o preço antes. Está com medo, ou está com pressa?
+- Aceitar.
+- Recusar.
+
+== entidade_aceitar ==
+Ashley (sorrindo): Se for com ele, eu aceito.
+Entidade: Eu sei. Você aceitou na primeira noite. Eu só gosto de ouvir.
+* Uma coisa fria segura a sua mão. Do mesmo jeito que ele segurava.
+
+== entidade_recusar ==
+Ashley (bravo): Não. Eu não preciso de você pra ficar com ele.
+Entidade: Não é que você não consiga viver sem ele.
+Ashley (normal): É que eu não QUERO.
+Entidade: ...Essa foi a coisa mais honesta que alguém já me disse. Eu espero.
+
+== final_aceitou ==
+* DIA 61.
+* Você acorda antes dela. A Ashley está dormindo de olhos abertos.
+[imagem: ashley_sorrindo]
+* Não. Ela está acordada. Olhando para você. Sorrindo, como se tivesse ganhado um presente.
+Andrew (assustado): Ley? Sonhou com o quê?
+Ashley (sorrindo): Com você, Andy.
+[imagem: fim]
+* Na palma da mão dela tem cera de vela. Vocês não têm velas.
+
+== final_recusou ==
+* DIA 61.
+* A Ashley está sentada na beirada da sua cama. De novo. Sorrindo, como se tivesse ganhado um presente.
+Andrew (triste): Pesadelo?
+[imagem: ashley_sorrindo]
+Ashley (sorrindo): Não. Eu ganhei uma discussão.
+Andrew (assustado): Com quem?
+Ashley (normal): Tô com fome.
+
+== desenhos ==
+* Embaixo da cama da Ashley, folhas e mais folhas.
+* A mesma coisa em todas: dois olhos no escuro. No canto de cada uma, um número. 1, 2, 3...
+* A última é a 29.
+Ashley (normal): Você tá mexendo nas minhas coisas, Andy?
+Andrew (assustado): Não. Caiu.
+Ashley (sorrindo): Então põe de volta.
+
+== desenhos_depois ==
+* Vinte e nove desenhos. Você não quer que ela te veja olhando.
+
+== cama_ashley ==
+* A cama dela está fria. Ela não tem dormido aqui.
+
+== janela ==
+* Tábuas do governo. Entre duas delas dá para ver a rua. Nenhum soldado. Nenhum carro. Nenhuma luz.
+
+== tv ==
+* Só chiado. Às vezes parece que tem alguém contando.
+
+== estante ==
+* Livros da mãe: "Pais e Limites", "Quando Ir Embora". Este tem a lombada bem gasta.
+
+== armario_cozinha ==
+* Armários vazios. Um pacote de sal. Você já pensou em comer o sal.
+
+== fogao ==
+* O gás acabou no Dia 33. No Dia 34 a Ashley queimou os livros da escola para fazer chá de nada.
+
+== mesa_cozinha ==
+* Quatro lugares. Três cadeiras.
+* Você procura a quarta com os olhos, como se cadeira saísse andando.
+
+== interfone ==
+* O interfone da portaria. Você encosta no ouvido. Nem chiado.
+
+== lixo ==
+* Você já olhou aqui. Duas vezes. Hoje.
+
+== banheira ==
+* A última água, guardada desde o Dia 41. Tem uma camada fina por cima. Melhor não pensar.
+
+== privada ==
+* Não.
+
+== espelho ==
+* Você se olha. Demora um segundo a mais para o reflexo fazer o mesmo.
+
+== escada_porao ==
+* A escada sobe até o teto e para. Não tem alçapão. Nunca teve.
+
+== ashley_geladeira ==
+Ashley (normal): A cozinha, Andy. Vai olhar.
+
+== ashley_dica1 ==
+Ashley (normal): O pai deixou recado naquele telefone. Eu nunca quis ouvir até o fim.
+
+== ashley_dica2 ==
+Ashley (normal): O quarto deles tá trancado. A mãe vivia perdendo aquela chave. Sempre no mesmo lugar.
+Ashley (desvia): Ela perdia tudo. Perdeu a gente.
+
+== ashley_dica3 ==
+Ashley (sorrindo): O ano em que a família ficou com quatro. É o ano em que eu nasci, bobo.
+Ashley (normal): Eu fiz vinte em janeiro. Você circulou no calendário da cozinha.
+
+== ashley_batida ==
+Ashley (bravo): Se for abrir, abre. Mas eu falei pra não abrir.
+
+== ashley_remedio ==
+Ashley (normal): A mãe guardava os calmantes no banheiro. Ela dizia que eram vitaminas. Eu sabia ler.
+
+== ashley_vai ==
+Ashley (normal): Vai logo. E volta logo. Eu vou contar os minutos.
+
+== ashley_dormir ==
+Ashley (normal): Vem dormir, Andy. Tá tarde. Ou cedo. Tanto faz.
+
+== ashley_fria ==
+Ashley (normal): ...
+* Ela olha através de você.

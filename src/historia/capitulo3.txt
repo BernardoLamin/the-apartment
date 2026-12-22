@@ -1,0 +1,731 @@
+// ROTEIRO DO CAPÍTULO 3 — A FUGA, e os quatro finais. Mesmo formato do capítulo 1.
+
+== c3_titulo ==
+* CAPÍTULO 3
+* A FUGA
+* DIA 62. QUATRO E DEZ.
+
+== c3_inicio ==
+[se: policia=verdade]
+* A cama dela está vazia. E arrumada. Ela nunca arruma a cama.
+* Em cima do travesseiro, o laço vermelho.
+Andrew (assustado): Ley?
+* "Quarenta dias. Cada um num quarto." Ela repetiu isso baixinho a noite toda. Você achou que era o vento.
+Andrew (assustado): Não. Não, não, não.
+* "Por lá, não", ela disse. Então foi para lá que ela correu. É o único lugar em que você não ia procurar.
+[fim se]
+[se: não policia=verdade]
+Ashley (normal): Falta quanto pra amanhecer?
+Andrew (normal): Duas horas. Vou fazer a mala.
+Ashley (desvia): Você já tem uma mala pronta, Andy.
+[fim se]
+* A mochila do 303 está no pé da sua cama. A que já veio com o seu nome.
+
+== c3_mala ==
+* Meias secas já tem. Quem fez esta mochila pensou nas meias. Sobra espaço para quatro coisas.
+
+// item, barra, o que aparece embaixo quando ele é escolhido
+== c3_mala_textos ==
+* corda | Oito metros. Dá para amarrar um no outro.
+* pe_cabra | Abre o que não quer abrir. Segura o que não quer ficar.
+* comida | Tudo o que sobrou. Dá para dois. Ou para um que não come há muito tempo.
+* fosforos | Seis palitos. O porão não tem luz.
+* caderno | O caderno da Dona Irene. Alguém devia ler isso lá fora.
+* foto | A praia. Vocês dois, e dois rostos riscados.
+* coelho | O coelho da Ley. Ela não vai pedir. Ela vai perceber.
+* casaco | Uma capa amarela. Cabem dois, se ninguém se mexer muito.
+
+== c3_mala_fim ==
+[se: não policia=verdade]
+* A Ashley abre a mochila que você acabou de fechar e conta as meias.
+Ashley (normal): Dois pares.
+Andrew (normal): Dois pares, Ley.
+[fim se]
+[se: não policia=verdade e tem coelho]
+Ashley (vergonha): ...Você pegou o coelho.
+[fim se]
+[se: não policia=verdade e não tem coelho]
+* Ela olha para a prateleira de cima. O coelho está lá. Ela não fala nada. Ela só confere se você viu.
+[fim se]
+[se: policia=verdade]
+* Dois pares de meia. Você conta duas vezes. Uma por você, uma por ela.
+[fim se]
+[se: laco_na_cama]
+* O laço vermelho não vai na mala. Vai no bolso.
+[fim se]
+
+// ------------------------------------------------------- a casa, pela última vez
+
+== c3_cama_andrew ==
+* Você dormiu aqui umas oito mil noites. Não consegue pensar em uma de que vá sentir falta.
+
+== c3_cama_ashley ==
+[se: policia=verdade e não laco]
+* O laço vermelho. Ela tem ele desde os cinco anos. Você guarda no bolso.
+[fim se]
+[se: não policia=verdade]
+* Ela não pegou nenhum dos desenhos.
+Ashley (normal): Eu sei de cor.
+[fim se]
+[se: policia=verdade e laco]
+* O travesseiro ainda está fundo no meio. Ela ficou sentada aqui um tempo, decidindo.
+[fim se]
+
+== c3_janela ==
+* Vermelho, azul, vermelho, azul, entre as tábuas. Parece Natal.
+
+== c3_tv ==
+* A estática parou. A tela mostra a sala, com um pouco de atraso.
+* Nela, vocês dois ainda estão no sofá.
+
+== c3_interfone ==
+* O interfone toca. Uma vez.
+* Você olha para o fio cortado, pendurado na parede. Ele não toca de novo.
+
+== c3_ashley_mala ==
+Ashley (normal): Leva pouca coisa. Quem leva muita coisa não volta.
+
+== c3_ash_descer ==
+Ashley (normal): Nove portas. Dez com a do porão. Onze com a de dentro.
+Andrew (normal): Pra que você tá contando?
+Ashley (normal): Pra saber quantas eu tenho que fechar depois.
+
+== c3_porta_sem_mala ==
+Andrew (normal): Primeiro a mala.
+
+== c3_sem_tempo ==
+* Não dá mais tempo de se despedir de porta.
+
+== c3_302_amigo ==
+[som: destranca]
+* O Sr. Silva abre antes de você bater. De gravata.
+[se: entregou_carta]
+Silva (sorrindo): A Marina chega hoje. Ela escreveu "nem que seja a pé". Ela sempre foi teimosa.
+[fim se]
+Silva (normal): Vocês vão pelo porão.
+Andrew (assustado): Como o senhor sabe?
+Silva (normal): Eu moro aqui há quarenta anos, menino. Você está com cara de porão.
+Silva (normal): Eu fico. Alguém tem que abrir a porta para essa gente quando eles conseguirem entrar.
+Silva (sorrindo): Quando chegar na rua, levanta a mão. A direita. Eu quero ver da janela.
+
+== c3_302_amigo_depois ==
+* Do outro lado da porta, ele está arrastando uma cadeira até a janela.
+
+== c3_302_culpado ==
+* Daqui a pouco vão arrombar esta porta. Por sua causa.
+- Avisar ele.
+- Descer olhando para os pés.
+
+== c3_302_avisa ==
+Andrew (chorando): Sr. Silva. A polícia vai vir. Eu disse que foi o senhor.
+* Demora. Quando a voz dele vem, vem sem raiva nenhuma. É pior.
+Silva (triste): Por que eu, meu filho?
+Andrew (chorando): Porque eu achei que ninguém ia sentir a sua falta.
+* Você nunca tinha dito uma verdade desse tamanho.
+Silva (normal): ...Obrigado por avisar. Agora vai.
+
+== c3_302_cala ==
+* Os seus pés sabem o caminho. Você deixa.
+
+== c3_302_porta ==
+* Você encosta a mão na porta do 302. Do outro lado, alguém prende a respiração.
+
+== c3_terreo_chega ==
+* Vermelho, azul, vermelho, azul. A chuva muda de cor no vidro.
+[se: policia=verdade]
+[imagem: nunes_porta]
+Nunes (normal): Tô aqui! O alicate tá vindo, vinte minutos. Cadê a sua irmã?
+Andrew (assustado): Eu já volto.
+Nunes (assustado): Moço. Moço! Fica onde eu te veja!
+[imagem: fim]
+* Você já está correndo.
+[fim se]
+[se: policia=mentira|culpar]
+* Vultos de capa, do outro lado. Alguém testa um alicate na corrente. Pequeno demais. Vão buscar outro.
+Ashley (normal): Não corre. Quem corre aparece.
+[fim se]
+[se: corpo=usar]
+* A luz passa pela poltrona. Por um segundo, parece que a Dona Irene virou a cabeça para ver quem era.
+[fim se]
+
+== c3_corrente ==
+* A corrente está fria e molhada. Do lado de dentro.
+* Você podia ficar aqui e esperar. Você pensa nisso com muita calma, e não fica.
+
+== c3_porta_porao ==
+[som: destranca]
+* A etiqueta diz PORÃO. A chave gira macia, como se alguém tivesse posto óleo ontem.
+[se: não policia=verdade]
+* A Ashley segura a alça da sua mochila. Não a sua mão. A alça.
+[fim se]
+
+// ----------------------------------------------------------------- o porão
+
+== c3_porao_chega ==
+* Três mesinhas, três velas apagadas. Você nunca pisou aqui.
+* Mas conhece. Dos desenhos. Ela desenhou esta sala vinte e nove vezes, até o ralo.
+[se: não policia=verdade]
+Andrew (assustado): Ley. Você já veio aqui?
+Ashley (vazio): Acordada, não.
+[fim se]
+* No meio do chão, um tanque de água parada, com uma escotilha no fundo. Na parede, três registros: um vermelho, um amarelo, e um azul sem a roda.
+
+== c3_porao_achou ==
+* Ela está sentada na beira da água, de costas. Sem o laço, parece muito menor.
+Andrew (chorando): Ley.
+Ashley (semlaco): São onze portas daqui até o nosso quarto. Eu contei. Nenhuma tranca por fora.
+Andrew (triste): Eu não ia deixar eles separarem a gente.
+Ashley (semlaco): Você pediu. "Tira a gente daqui. Por favor." Você falou "por favor", Andy.
+Andrew (chorando): Eu tava com medo.
+Ashley (semlaco): De mim?
+* A água pinga. Três. Quatro.
+Andrew (triste): ...Às vezes.
+* Ela balança a cabeça, devagar. Como quem confere um troco e vê que está certo.
+* Você estende o laço. Ela olha para ele um tempo e prende de volta, torto. Você não arruma.
+Ashley (normal): Eu não volto lá pra cima.
+Andrew (normal): Eu sei. Então é por aqui.
+
+== c3_nao_sobe ==
+* Lá em cima, a luz vermelha continua girando. Não.
+
+== c3_valvula_falta ==
+* O registro azul. Só o eixo. Alguém tirou a roda, e faz pouco tempo: o metal ainda brilha.
+* Do outro lado do porão tem luz embaixo de uma porta.
+
+== c3_valvula_travada ==
+* Gira um quarto de volta e para. As três rodas são ligadas. Sem a azul, nenhuma anda.
+
+== c3_escotilha_agua ==
+* A água está mais funda do que parece. A escotilha no fundo, o seu rosto em cima dela.
+
+== c3_vela ==
+* Uma vela gasta. Se você tivesse fogo...
+
+== c3_vela_acende ==
+[som: caixa_luz]
+* Três palitos, três velas. A sala do sonho dela, acesa.
+* Na parede, em cima dos registros, uma criança escreveu na fuligem com o dedo: "sol, mar, bombeiro".
+[se: lembra homem]
+Andrew (sorrindo): O menino do 304.
+[fim se]
+
+== c3_vela_depois ==
+* "sol, mar, bombeiro". A letra é de quem acabou de aprender.
+
+== caldeira ==
+* A caldeira está morna. Ninguém acende essa caldeira faz dois meses.
+
+== bancada ==
+* As ferramentas do zelador do 304, penduradas por tamanho. Falta um cano.
+
+// -------------------------------------------------------------- o depósito
+
+== c3_deposito_porta ==
+* Passos, atrás da porta. Quatro, para. Quatro, para.
+[se: confianca>34]
+Ashley (normal): É ele. Andava igualzinho lá em cima.
+Ashley (normal): Tem armário de ferro aí dentro, eu tô vendo pela fresta. Se ele vier, entra num. E não respira quando ele passar perto.
+[fim se]
+[se: confianca<35]
+* A Ashley está olhando pela fresta. Ela viu alguma coisa que ajudaria. Ela olha para você e decide não contar.
+[fim se]
+Ashley (normal): Eu fico. Alguém tem que tomar conta da água.
+
+== c3_deposito_chega ==
+* Alguém anda lá no fundo com um lampião. Atrás dele tem uma mesa. Em cima dela, uma roda azul.
+
+== c3_pego ==
+[som: pancada]
+Heitor (bravo): QUEM TÁ AÍ?
+* A luz na sua cara. Uma coisa de ferro passa a um palmo da sua orelha.
+* Você não pensa. Você corre.
+
+== c3_pego_fora ==
+Ashley (assustado): Ele te viu?
+Andrew (assustado): Viu. Não me reconheceu.
+Ashley (desvia): ...Por que ele ia te reconhecer?
+
+== c3_pego_de_novo ==
+[som: pancada]
+* A luz te acha outra vez. Agora ele está entre você e a porta.
+
+== c3_roda ==
+* A roda azul. Gelada, e mais pesada do que parece.
+[som: clique]
+* Atrás de você, o lampião apaga.
+
+== heitor_ataca ==
+[imagem: heitor_fresta]
+Heitor (bravo): Veio pregar essa também?
+[som: pancada]
+* Ele vem com o cano. Ele está magro. É muito mais forte do que parece.
+
+== heitor_segura ==
+* Você segura o pulso dele. O cano cai, rola, para. Os dois ficam olhando para a sua mão.
+
+== heitor_apanha ==
+[som: dor]
+* O cano pega no seu ombro. Você cai sentado. Ele levanta de novo.
+* E não desce.
+
+== heitor_reconhece ==
+Heitor (assustado): ...Andrew?
+Heitor (chorando): Cara. Você tá um palito.
+* O cachecol. Você conhece esse cachecol.
+
+== heitor_fala ==
+Heitor (bravo): Trinta e oito dias. Eu batia na madeira e chamava o seu nome.
+Heitor (triste): Você tava do outro lado. De olho aberto. E não me ouvia.
+Andrew (chorando): Fui eu. Eu preguei.
+* A Ashley está na porta do depósito. Você não viu ela chegar.
+Ashley (normal): Eu pedi. Ele obedeceu.
+Heitor (bravo): Você.
+Ashley (normal): Você ia levar ele embora.
+Heitor (chorando): Eu ia levar os DOIS! Eu fiz três mochilas! Eu roubei meia do seu tamanho, garota!
+* Ninguém fala. O gerador tosse no canto.
+* Ele está tremendo. De frio, de raiva, de fome. Não dá para saber em que ordem.
+[se: tem comida]
+- Pedir desculpa. Dar toda a comida para ele.
+[fim se]
+[se: não tem comida]
+- Pedir desculpa.
+[fim se]
+- Pegar a roda e trancar a porta por fora.
+- "Ley... resolve."
+
+== heitor_desculpa ==
+[se: tem comida]
+* Você esvazia a mochila na frente dele. Ele não avança. Ele pergunta: "Posso?"
+[fim se]
+Andrew (chorando): Desculpa. Eu não lembro e fui eu. As duas coisas.
+Heitor (chorando): Eu tentei te odiar. Tive tempo. Eu só conseguia pensar: daqui a pouco ele acorda e abre.
+* Ele limpa o nariz no cachecol.
+Heitor (normal): Escuta. O portão no fim da galeria. Vocês vão achar que tá trancado. Não tá. Nunca teve cadeado. Ele só é pesado.
+Heitor (desvia): Eu fui até lá ontem. Sozinho não abre. Precisa de dois.
+Andrew (assustado): Vem com a gente.
+* Ele olha para a Ashley. A Ashley olha para o chão.
+Heitor (normal): Não. Eu vou subir e bater naquele vidro até alguém me ver. Eu tô precisando que alguém me veja.
+Heitor (sorrindo): Toma a roda. E come alguma coisa, palito.
+
+== heitor_tranca ==
+* Você pega a roda e vai saindo de costas. Ele demora para entender. Quando entende, já é a porta.
+[som: porta_fecha]
+Heitor (assustado): Não. Não. De novo não. Andrew. ANDREW!
+* A tranca é por fora. Você se pergunta quem faz um depósito que tranca por fora.
+Ashley (sorrindo): Calma, moço. É só até a gente passar.
+Andrew (vazio): É só até a gente passar.
+* Desta vez você está acordado, e ouve tudo.
+
+== heitor_resolve ==
+Andrew (vazio): Ley... resolve.
+* Leva um segundo. O tempo que alguém demora para ficar feliz.
+Ashley (sorrindo): Vira de costas, Andy. Conta até cem. Não vira.
+* Um. Dois. Três. Você conta em voz alta, para não ouvir.
+[som: impacto2]
+* Quarenta e um. Quarenta e dois. Uma coisa pesada cai. O gerador para de tossir.
+* Noventa e nove.
+* Cem.
+Ashley (normal): Pronto. Toma a sua roda.
+* A mão dela está molhada. É a água. Você resolve que é a água.
+
+== c3_trancado ==
+* Ele parou de bater. Está escutando vocês.
+
+== c3_silencio ==
+* Você não olha para dentro.
+
+== mesa_heitor ==
+* Um lampião, uma lata raspada, e um prato limpo para uma visita que não veio.
+
+== cama_heitor ==
+* Ele dorme virado para a porta. Com os sapatos calçados.
+
+== mochila_heitor ==
+* Uma bolsa fechada com fita crepe. "ASHLEY". Dentro: meias pequenas, listradas. E um laço novo, ainda na embalagem.
+[se: ashley_junto]
+* A Ashley lê o próprio nome. Fecha o zíper. Abre. Fecha de novo.
+[fim se]
+
+== mapa_heitor ==
+* O mesmo plano, desenhado de novo, de memória. "ESCADA, PORÃO, ESGOTO, RUA."
+* Embaixo, sublinhado: "PRECISA DE DOIS".
+
+// ------------------------------------------------------------- os registros
+
+== c3_poe_roda ==
+* A roda azul encaixa no eixo com um suspiro. Agora são três.
+
+== c3_ash_registros ==
+[se: confianca>34]
+Ashley (fechado): Primeiro a que esquenta. Depois a que chora. Depois a que sangra.
+Andrew (assustado): De onde você tirou isso?
+Ashley (normal): Ele canta. A letra é horrível, mas a música é boa.
+[fim se]
+[se: confianca<35]
+Ashley (normal): Você que é bom de consertar as coisas, Andy. Conserta.
+[fim se]
+
+== c3_registro_errado ==
+[som: valvula]
+* Um estalo ruim. A água sobe um dedo, e as três rodas voltam sozinhas para o lugar.
+
+== c3_drena ==
+[som: agua]
+* A água gira, engole o próprio meio e vai embora, com um som de garganta.
+* No fundo do tanque, a escotilha. Em volta dela, marcas de pé descalço. Pequenas.
+[se: pacto=aceitar]
+Ashley (desvia): Foi aqui que eu disse sim.
+[fim se]
+[se: não pacto=aceitar]
+Ashley (desvia): Foi aqui que eu disse não. Ele não ficou bravo. Isso é que foi estranho.
+[fim se]
+
+// ----------------------------------------------------------------- o esgoto
+
+== c3_esgoto_chega ==
+* Duas valas. Duas passarelas recolhidas. Lá no fundo, uma grade, e luz de verdade atrás dela.
+* Três alavancas. Cada uma só fica embaixo enquanto alguém segura.
+Andrew (normal): Um segura, o outro passa. Aí troca.
+Ashley (normal): E se quem passou não segurar?
+* Só dá para ouvir a água.
+Andrew (triste): Aí o outro fica.
+[se: tem corda]
+* Você amarra uma ponta da corda na sua cintura e a outra na dela. Ela confere o nó. Duas vezes.
+[fim se]
+[se: tem coelho]
+* Você tira o coelho da mochila. Ela não agradece. Põe ele debaixo do braço, do jeito que fazia, com a orelha torta para fora.
+[fim se]
+
+== c3_alavanca ==
+* Pesada. Ela puxa de volta o tempo todo, como se tivesse vontade própria.
+
+== c3_trava ==
+* O pé de cabra cabe certinho entre a alavanca e a parede.
+- Travar. Deixar ele aqui.
+- Segurar com a mão mesmo.
+
+== c3_travou ==
+[som: pancada]
+* A alavanca fica embaixo. Sozinha. Ninguém precisa segurar.
+Ashley (assustado): ...Dá pra fazer isso?
+* Ela parece quase ofendida.
+
+== c3_travada ==
+* O pé de cabra continua lá, firme. Ninguém precisa segurar.
+
+== c3_solta ==
+[som: portao]
+* A passarela some um palmo embaixo do seu pé. Um segundo. Volta.
+Andrew (assustado): LEY!
+Ashley (normal): Escorregou.
+* Ela não pisca.
+
+== c3_outro_andrew ==
+* A saída é logo ali. Ela ainda está lá atrás, segurando a alavanca com as duas mãos, de olho em você.
+* Ninguém ia saber. Ia ser só o barulho da água.
+* Você pensa nisso por quatro segundos. Você conta.
+Andrew (vazio): ...
+
+== c3_outro_ashley ==
+* Ele ainda está lá atrás, segurando. Daqui ele parece pequeno.
+* Você podia ir. A ideia passa, como um ônibus para uma cidade onde você nunca morou.
+* Aí vem a outra ideia. Se você consegue pensar isso, ele também consegue.
+Ashley (assustado): Andy! Vem logo!
+
+== c3_sozinho_andrew ==
+* A sua mão já está na grade. Atrás de você ninguém chama. Ela só olha.
+* Você volta para a alavanca.
+
+== c3_sozinho_ashley ==
+* Sem ele, não. Não chega nem a ser uma decisão.
+
+== c3_esgoto_par ==
+[se: confianca>34]
+Ashley (normal): Eu seguro. Vai. Eu seguro.
+[fim se]
+[se: confianca<35]
+Ashley (desvia): Você vai voltar pra me buscar. Né?
+[fim se]
+
+== c3_esgoto_andrew ==
+Andrew (normal): Tô aqui, Ley. Uma vala de cada vez.
+
+== pinguim ==
+* Um pinguim de pelúcia, encharcado. Do tamanho exato do buraco no travesseiro do 304.
+* Eles passaram por aqui. Com duas crianças e um cachorro, de madrugada. Eles passaram.
+
+== pinguim_depois ==
+* O pinguim está na sua mochila, pingando.
+
+== c3_nao_volta ==
+* Atrás só tem água.
+
+// ------------------------------------------------------------------ a saída
+
+== c3_saida_chega ==
+* Um portão de ferro. Atrás dele, um pedaço de céu cor de leite. Está amanhecendo.
+[se: tem coleira]
+* Lá fora, um cachorro late. Você tira a coleira do bolso. A plaquinha tilinta.
+[som: cachorro]
+* O latido para. Depois volta, três vezes mais rápido.
+Andrew (sorrindo): Farofa.
+Ashley (assustado): Eles não morreram?
+* É a primeira vez que você vê ela errar uma conta.
+[fim se]
+
+== c3_ash_saida ==
+Ashley (desvia): Tá claro demais aí fora.
+
+== portao ==
+[imagem: grade]
+* Vocês encostam na grade. Tem uma praça. Tem um banco. Tem um poste apagando sozinho, porque já é de manhã.
+Andrew (chorando): Tá ali. Tá bem ali.
+Ashley (assustado): Tá trancado?
+* Você procura o cadeado. Procura a corrente. Passa a mão em volta, em cima, embaixo.
+[se: heitor=desculpa]
+Andrew (vazio): Ele falou a verdade. Não tem tranca.
+[fim se]
+[se: não heitor=desculpa]
+Andrew (vazio): Não tem tranca.
+[fim se]
+* Nunca teve.
+
+== confronto_1 ==
+[imagem: confronto]
+Ashley (chorando): Espera. Andy, espera. Lá fora a gente é o quê?
+Andrew (triste): Gente, Ley.
+Ashley (chorando): Lá fora você vai ter um emprego. E um amigo. E uma porta com chave. E eu vou ser a irmã que liga demais.
+[se: enterro>2]
+Andrew (bravo): E isso é ruim? Isso é o que as pessoas SÃO!
+Ashley (bravo): Você só existe por minha causa!
+Andrew (bravo): E você só existe porque eu deixo.
+* As duas frases ficam no ar. Nenhum dos dois queria ter razão.
+Andrew (chorando): A gente não tá sobrevivendo, Ley. A gente tá só apodrecendo junto.
+[fim se]
+[se: enterro<3]
+[imagem: confronto_vazio]
+Andrew (vazio): Então eu não vou ter nada disso.
+Ashley (normal): Você só existe por minha causa, Andy.
+Andrew (vazio): E você só existe porque eu deixo.
+* Vocês falam sem levantar a voz. Como quem deseja boa noite.
+Andrew (vazio): A gente não tá sobrevivendo. A gente tá só apodrecendo junto.
+Ashley (sorrindo): Junto.
+[fim se]
+[imagem: fim]
+* A luz da manhã pisca. Uma vez. Como um olho.
+
+== entidade_portao ==
+[imagem: olhos_dois]
+Entidade: Que bonito. Eu quase não quis interromper.
+[se: pacto=aceitar]
+Entidade (sorrindo): Eu disse que tirava vocês daqui, Ashley. Está aí. De nada.
+[fim se]
+[se: não pacto=aceitar]
+Entidade (sorrindo): Você me disse não, Ashley. E olhe só onde você está, mesmo assim.
+[fim se]
+Andrew (assustado): Foi você. Você trancou a gente aqui.
+Entidade: Eu? Eu nunca tranquei uma porta na vida. Faça a conta.
+Entidade: A portaria, nove vizinhos com medo. O 303, o seu martelo. A escada, os braços dela.
+Entidade (sorrindo): Este portão, ninguém. Vocês nem tentaram empurrar.
+[imagem: favor]
+Entidade: Agora vocês me devem um favor.
+Ashley (assustado): Que favor?
+Entidade: Um só. Pequeno. Nunca se larguem.
+Entidade (sorrindo): Fiquem assim, desse jeitinho. Fazia muito tempo que eu não comia tão bem.
+
+== escolha_final ==
+[imagem: grade]
+* O silêncio depois é igual ao da cozinha, quando a mãe saía.
+Ashley (chorando): Se você for embora, quem vai cuidar de você?
+* É a sua frase. Na boca dela, ela parece outra coisa. Parece uma pergunta de verdade.
+- Ir embora.
+- Ficar.
+
+// ------------------------------------------------------------------- ir
+
+== final_nao_consegue ==
+* Você abre a boca para dizer "eu vou".
+Andrew (vazio): Eu fico.
+* Não foi você que falou. Ou foi. Você disse sim vezes demais esta semana. A boca aprendeu o caminho.
+
+== final_ir ==
+Andrew (chorando): Eu vou, Ley.
+* Você esperava um grito. Não vem. Ela vai encolhendo, até ficar do tamanho que tinha com sete anos.
+Ashley (chorando): Eu faço arroz. Eu aprendo a fazer. Eu fico quietinha.
+Andrew (chorando): Eu sei que você fica.
+[som: portao]
+* Você empurra o portão. Sozinho, consegue um palmo. Dois. O suficiente para passar um só, de lado.
+* Você passa.
+[som: passaros]
+* O ar daqui não tem cheiro de nada. Você tinha esquecido que ar podia não ter cheiro.
+* Atrás de você, do lado de dentro da grade, ela senta no chão. Igual ao dia em que a mãe esqueceu de buscar vocês dois na escola.
+- Continuar andando.
+- Voltar.
+
+== enterro_vai ==
+* Você não olha para trás. Se olhar, volta.
+
+// estas aparecem uma por vez, em tela preta
+== enterro_depois ==
+* TRÊS ANOS DEPOIS.
+* Uma janela que abre. Uma porta com chave, por dentro. Você descobriu de que música gosta. É uma que ela ia odiar.
+[se: policia=verdade]
+* Ela saiu do prédio naquela manhã, com um cobertor nos ombros e a mão da sargento nas costas. Você viu no jornal. Você viu onze vezes.
+[fim se]
+[se: não policia=verdade]
+* Quando a polícia desceu, não tinha ninguém no porão. Só um laço vermelho, amarrado na grade. O nó era seu. Era o nó que você ensinou.
+[fim se]
+[se: heitor=desculpa]
+* O Heitor mora no quarto ao lado. Ele ainda dorme com a porta aberta.
+[fim se]
+[se: heitor=trancar]
+* Naquele dia você ligou de um orelhão, sem dizer o nome: "tem um homem no depósito". Acharam ele vivo. Você nunca mais fechou uma porta sem olhar dentro.
+[fim se]
+[se: heitor=resolve]
+* Ninguém nunca perguntou do Heitor. Você também não.
+[fim se]
+[se: tem caderno]
+* A filha da Dona Irene liga às terças. Ela tem a mesma risada, dizem. Você só conheceu a letra.
+[fim se]
+[se: tem foto]
+* A foto da praia está na geladeira. Dois rostos inteiros. Você nunca explica para as visitas.
+[fim se]
+
+== fim_enterro ==
+[imagem: fim_enterro]
+[som: relogio]
+* Às quatro da manhã, o telefone toca.
+- Atender.
+- Deixar tocar.
+
+== enterro_atende ==
+[imagem: fim_enterro]
+* Uma respiração. Duas. Três. Ela está contando.
+* "Andy? Você comeu?"
+* Você fica ouvindo até clarear. Nenhum dos dois desliga.
+* De manhã, você vai guardar o aparelho. O fio não está na parede. Você não lembra desde quando.
+
+== enterro_toca ==
+[imagem: fim_enterro]
+* Doze toques. Você conta.
+* No silêncio que fica, uma voz conhecida, dentro da sua cabeça, sem mágoa nenhuma:
+* "Tudo bem. Eu ligo amanhã."
+
+== final_volta ==
+* Quatro passos. Foi o quanto durou.
+* Ela não chamou. É por isso que você para.
+* Você volta porque quer. Demora um pouco para notar a diferença. Ela é do tamanho da sua vida inteira.
+Andrew (chorando): Eu não vou mais te carregar.
+Ashley (chorando): Eu sei.
+Andrew (chorando): Eu vou andar do seu lado. Se você andar.
+* Ela levanta sozinha. As pernas tremem. Você não ajuda. É a coisa mais difícil que você já fez.
+Andrew (normal): Ele não abre com um só. Empurra daí.
+
+== fim_amanhecer ==
+[som: portao]
+* O portão abre inteiro.
+[imagem: fim_amanhecer]
+* Do lado de fora, um do lado do outro. Ninguém segurando ninguém.
+* Lá atrás, no escuro, alguma coisa chama. Primeiro com a voz da mãe. Depois com a sua, chamando por ela. Depois com a dela, chamando por você.
+* Os dois escutam. Nenhum dos dois vira.
+[se: farofa]
+* Um cachorro cor de caramelo atravessa a praça correndo, como se vocês fossem exatamente quem ele estava esperando.
+[fim se]
+[se: pinguim]
+* Atrás dele vem um menino de seis anos. Ele reconhece o pinguim antes de reconhecer vocês.
+[fim se]
+[se: tem casaco]
+* Você põe a capa amarela nos ombros dela. Ela tira e põe nos seus. No fim, ninguém usa a capa.
+[fim se]
+[se: abriu_302]
+* Na esquina, você levanta a mão direita. No terceiro andar, alguém levanta de volta.
+[fim se]
+[se: heitor=trancar]
+* A primeira coisa que você diz para a primeira pessoa que aparece: "Tem um homem preso lá embaixo. Fui eu. Duas vezes."
+[fim se]
+[se: heitor=resolve]
+* Tem uma coisa no porão que vocês vão ter que contar. Os dois sabem. Andam mais devagar por causa dela.
+[fim se]
+[se: policia=verdade]
+* Quarenta dias, cada um num quarto. Ela escreveu todos os dias. No trigésimo, veio uma linha só: "hoje eu esqueci de contar".
+[fim se]
+[se: não policia=verdade]
+* Vocês batem no vidro da viatura e contam tudo. Cada um numa sala, sem combinar. As duas histórias batem.
+[fim se]
+* Não é um final feliz. É um dia. O primeiro.
+Ashley (normal): Andy?
+Andrew (normal): Oi.
+Ashley (vergonha): Tô com fome.
+Andrew (sorrindo): Eu também.
+* A padaria está abrindo.
+
+// ------------------------------------------------------------------ ficar
+
+== final_ficar ==
+Ashley (sorrindo): Eu sabia.
+* Vocês sobem. São onze portas. Ela fecha uma por uma, com cuidado, como quem cobre uma criança.
+* Na portaria, a sargento está de costas, no rádio, pedindo um alicate maior. Vocês passam abaixados. A Ashley prende o riso.
+
+== c3_pregar_chega ==
+* O 301. Ninguém acende a luz. Ninguém precisa.
+Ashley (sorrindo): Pega o martelo, Andy.
+
+== c3_ash_pregar ==
+Ashley (sorrindo): Eu seguro os pregos. Igual da outra vez.
+
+== c3_pregar ==
+* Quatro ripas. Desta vez, da cama dela.
+* A mão aberta, os pregos na palma. Você está acordado. Você quer que fique registrado que está acordado.
+
+== fim_apodrecer ==
+[imagem: fim_apodrecer]
+* Bateram na porta por uma semana. Chamaram pelo nome. Vocês ficaram quietos no sofá, rindo sem som.
+* Depois cansaram.
+* DIA 90. Ela fez arroz. Queimou embaixo, ficou duro no meio, salgado em cima. Você raspou a panela.
+* DIA 120. Vocês pararam de contar.
+Ashley (normal): Andy?
+Andrew (vazio): Oi.
+Ashley (sorrindo): Nada. Só pra ver se você tava aí.
+* A porta está pregada por dentro. É quentinho aqui.
+* De vez em quando alguém bate na parede. Quatro vezes. Vocês batem de volta.
+
+// ------------------------------------------------------------------- caos
+
+== caos_1 ==
+[imagem: olhos_dois]
+Entidade: Não precisam procurar a tranca.
+Entidade (sorrindo): Vocês fizeram tudo o que eu ia pedir. Eu nem cheguei a pedir.
+Entidade: A lata. O velho. A vela. A senhora da poltrona. O menino do cachecol.
+Entidade: Vocês querem sair?
+- Sim.
+- Sim.
+
+== caos_2 ==
+[imagem: favor]
+Entidade: Lá fora tem outros prédios. Outras portas. Gente que abre, porque vocês são tão novos, e tão educados.
+Entidade: Vocês vão bater?
+- Sim.
+- Sim.
+- Sim.
+
+== caos_3 ==
+[imagem: favor]
+Entidade: E vão fazer o que for preciso, um pelo outro, sem perguntar o preço?
+* Você olha para ela. Ela já está olhando para você.
+- Sim.
+- Sim.
+- Sim.
+- Sim.
+
+== fim_caos ==
+[som: portao]
+* O portão abre sem ninguém empurrar.
+* TRÊS SEMANAS DEPOIS. Outro prédio. Outras tábuas nas janelas.
+[som: batida]
+* Três batidas, bem fracas. Pelo olho mágico, um rapaz e uma moça, ensopados de chuva.
+[imagem: fim_caos]
+Ashley (sorrindo): Oi! Desculpa incomodar. A gente é do 301. A senhora não teria um pouquinho de açúcar?
+[som: destranca]
+* A corrente da porta desliza.
+[imagem: fim]
+Entidade (sorrindo): Agora vocês são meus.

@@ -1,0 +1,195 @@
+// LEMBRANÇAS — cenas do passado, guardadas no diário. Os títulos ficam em lembrancas-lista.ts.
+
+== lemb_dia0 ==
+* Entre as tábuas dá para ver um pedaço da rua. Foi daqui que você viu.
+* DIA 0.
+[imagem: pais_saindo]
+* Duas malas. A mãe na frente, sem olhar para trás. Ela nunca olhava.
+* O pai parou na porta com a mão na maçaneta. O tempo de uma música inteira.
+Pai: Cuida dela, filho. É só até amanhã.
+* Você tem 22 anos e respondeu "tá bom" do mesmo jeito que respondia com sete.
+[imagem: fim]
+* Quando a porta fechou, a Ashley já estava acordada. Ela não perguntou para onde eles iam.
+Ashley (normal): Quem leva duas malas pra ir na farmácia, Andy?
+Andrew (triste): Ela percebeu primeiro. Ela sempre percebe primeiro.
+
+== arroz_inicio ==
+* O gás acabou no Dia 33. O fogão é só um móvel agora.
+* Mas a mão lembra. Boca da frente, à esquerda. Girar, esperar, acender.
+* Você tinha nove anos na primeira vez.
+
+== arroz_chega ==
+* 1999. Sete e meia da noite. O fogão batia no seu queixo.
+Ley (triste): Andy, a mamãe já vem?
+Andy (normal): Já, já.
+Ley (triste): Você falou isso ontem.
+Andy (sorrindo): Hoje eu vou fazer arroz. Eu vi como faz.
+
+== arroz_ley ==
+Ley (normal): A panela tá lá em cima. Só a mamãe alcança.
+Andy (normal): A mamãe e uma cadeira.
+
+== arroz_ley2 ==
+Ley (sorrindo): Eu posso mexer?
+Andy (normal): Não pode mexer. Senão gruda.
+Ley (sorrindo): Você não sabe se gruda.
+Andy (sorrindo): ...Não sei.
+
+== arroz_bilhete ==
+* A letra da mãe: "Plantão. Tem arroz. O Andrew faz."
+* Você leu três vezes antes de entender que o Andrew era você.
+
+== arroz_geladeira ==
+* Meio limão. Um ovo. Uma jarra d'água. Um desenho seu preso com ímã, do lado de fora, desde o ano passado.
+
+== arroz_alto ==
+* O armário de cima. As panelas moram lá. Você pula. Falta um palmo.
+Andy (normal): Se eu tivesse alguma coisa pra subir.
+
+== arroz_cadeira_longe ==
+* Uma cadeira. Se ela estivesse encostada no balcão, embaixo do armário...
+
+== arroz_panela ==
+* Você sobe. A cadeira balança. A Ley segura o encosto com as duas mãos, séria, como se segurasse um prédio.
+Ley (assustado): Não cai, tá?
+Andy (sorrindo): Não vou cair.
+* Panela.
+
+== arroz_panela_foi ==
+* As outras panelas são grandes demais.
+
+== arroz_cadeira_depois ==
+* A cadeira fica aí. A mãe vai perguntar quem mexeu. Ou não vai.
+
+== arroz_saco ==
+* O saco de arroz é do tamanho da Ley. Você pega três copos. Depois devolve um.
+
+== arroz_falta ==
+* O fogão. Falta alguma coisa antes: uma panela, e o arroz.
+
+== lemb_arroz ==
+[imagem: crianca_arroz]
+[se: arroz_bom]
+* Pela primeira vez, não queimou. Ninguém mais sabe disso. Só vocês dois.
+Ley (sorrindo): Tá igual o da mamãe!
+Andy (sorrindo): Tá melhor.
+[fim se]
+[se: não arroz_bom]
+* Queimou embaixo, ficou duro no meio, salgado em cima.
+Ley (normal): ...
+Ley (sorrindo): Tá bom.
+Andy (triste): Tá ruim, Ley.
+Ley (sorrindo): Tá bom porque é seu.
+[fim se]
+* Ela comeu tudo. Raspou a panela. Dormiu na mesa, com a mão na sua manga.
+* A mãe chegou depois da meia-noite, viu a louça lavada e disse: "Ótimo. Então você dá conta."
+[imagem: fim]
+Andrew (desvia): Foi um elogio. Eu passei anos achando que foi um elogio.
+
+== lemb_dia15 ==
+* O interfone da portaria. Mudo desde o Dia 15.
+* DIA 15. Acabou o que tinha em casa. Você apertou todos os botões, um por um.
+* Sexto andar, ninguém. Quinto, ninguém. Quarto, ninguém. No segundo, alguém tirou do gancho.
+* Você ouviu um relógio de parede. E a voz de uma senhora, bem baixinho:
+* "É o menino do 301? Não aperta mais, meu filho. Toda vez que toca, alguém pensa que é a comida e abre a porta."
+Andrew (triste): A senhora tá bem?
+* Ela demorou para responder. Como se fosse uma pergunta difícil.
+* "Eu tenho chá." E desligou.
+Andrew (desvia): Eu devia ter perguntado o nome dela.
+
+== lemb_dia30 ==
+* A cama dela está fria. Ela não tem dormido aqui.
+* DIA 30. Você acordou com sede e a cama dela estava assim. Vazia.
+* Ela estava na sala, de pé, de frente para a TV desligada. Conversando.
+Andrew (assustado): Ley? Com quem você tá falando?
+Ashley (vazio): Com ninguém. Volta pra cama.
+* Ela estava dormindo. De olho aberto, respondendo certinho. E os pés estavam sujos de terra.
+* Vocês moram no terceiro andar.
+Andrew (desvia): Limpei os pés dela com um pano molhado. De manhã ela perguntou por que o chão estava úmido.
+
+== lemb_dia45 ==
+* A porta da frente. A última vez que alguém pediu alguma coisa foi por aqui.
+* DIA 45. Três batidas fracas, lá da escada, de trás dos móveis.
+* "Tem alguém aí em cima? É a Irene, do 204. Eu só queria um pouquinho de açúcar."
+* Açúcar. Ninguém pede açúcar quando está com fome. Ela estava com vergonha.
+* A sua mão já estava na maçaneta. A mão da Ashley estava em cima da sua.
+Ashley (normal): Não é com a gente.
+Andrew (triste): ...
+* Ela bateu mais duas vezes. Pediu desculpa pelo barulho. Desceu um degrau de cada vez.
+* Você contou os degraus.
+
+== pregos_inicio ==
+* O martelo do pai. O cabo tem uma marca de dente, de quando você era bebê.
+* O que ele está fazendo aqui fora?
+* Você fecha a mão em volta do cabo.
+Andrew (vazio): ...
+
+== lemb_dia23 ==
+* DIA 23. Quatro e pouco da manhã.
+* Quatro ripas. Da sua cama. Alguém segurava os pregos na palma da mão aberta e entregava um por um.
+* Do outro lado da porta, alguém batia. Primeiro com os dedos. Depois com o punho.
+* E falava o seu nome.
+Andrew (assustado): Fui eu. Fui eu que preguei essa porta.
+[se: ashley_junto]
+Ashley (normal): Você não lembra de muita coisa, Andy. Eu lembro por nós dois.
+[fim se]
+* De quem era a mão que entregava os pregos, você sabe.
+
+== lemb_dia12 ==
+* A ata da reunião de moradores. Papel timbrado, letra caprichada. Dia 12.
+* "Proposta: trancar a portaria POR DENTRO, para que nenhum doente entre. A chave será descartada."
+* "A favor: 9. Contra: 3. Assinado: Irene Prado, síndica."
+* Você lembra dessa noite. Todo mundo de máscara, longe um do outro, com medo de tossir.
+* Ninguém gritou. Levantaram a mão, como na escola.
+Andrew (assustado): Eu levantei a mão. Eu não lembro pra qual lado.
+[se: ashley_junto]
+Ashley (sorrindo): Eu lembro.
+[fim se]
+
+== lemb_homem ==
+* Duas camas pequenas, uma do lado da outra. Vocês tinham duas assim.
+* 1997. Você tinha sete anos. A mãe se abaixou para ficar da sua altura. Ela nunca se abaixava.
+Mãe: Cuida da sua irmã. Você é o homem da casa.
+* Você riu, porque achou que era brincadeira. Ela já tinha pegado a bolsa.
+[imagem: crianca_medo]
+* Faltou luz naquela noite. A Ley tremia. Você também.
+Ley (chorando): Andy, você tá com medo?
+Andy (assustado): Não.
+* Foi a primeira mentira que você contou para ela. Funcionou tão bem que você nunca mais parou.
+
+== lemb_ley17 ==
+* DEZESSETE ANOS. Você acordou às quatro e tinha alguém em pé no canto do quarto.
+* Alto demais. Quieto demais. Virado para a cama dele.
+Ashley (normal): Eu não gritei. Eu perguntei o que ele queria.
+* "Nada", ele disse. "Eu só vim ver como é ser tão necessário para alguém."
+* De manhã você não contou. O Andrew ia ligar para um médico, e o médico ia fazer perguntas, e alguém ia achar que vocês dois precisavam de espaço.
+Ashley (desvia): Eu não precisava de espaço.
+
+== lemb_fuga16 ==
+* 2006. Você tinha dezesseis. Uma mochila pronta embaixo da cama, desde março.
+* Dois dias. Foi isso que durou. Rodoviária, um banco, um salgado, uma cidade com nome de santo.
+* Na segunda noite o celular tocou. Era ela. Não estava chorando.
+* Ela só disse o que ia fazer se você não voltasse. Com calma. Como quem lê uma lista de mercado.
+Andrew (triste): Eu peguei o ônibus das quatro.
+* Quando você abriu a porta, ela estava sentada no chão do corredor, de mochila também.
+Ashley (normal): Eu ia te procurar. Eu só não sabia pra que lado.
+* Vocês nunca falaram disso. Toda vez que você faz uma mala, ela conta as meias.
+
+== lemb_heitor ==
+* O Heitor. Terceiro colegial, fundo da sala, fone num ouvido só para escutar você com o outro.
+* Foi o único que perguntou o que VOCÊ queria ser. Você não soube responder. Ele achou graça. Disse que tinha tempo.
+* No fim do ano ele foi embora e não se despediu. Foi isso que você pensou, por oito anos.
+Heitor (triste): Eu te mandei mensagem. "Vem morar com a gente no fim do ano." Fiquei esperando a resposta feito um otário.
+Andrew (assustado): Eu nunca recebi mensagem nenhuma.
+Heitor (desvia): É. Eu tive bastante tempo pra entender essa parte, lá dentro.
+
+== lemb_carta ==
+[som: papel]
+* Selo do Dia 9. A letra do pai, inclinada, como se quisesse sair do papel.
+* "Filho. A gente está na casa da sua tia. Aqui não tem quarentena. A sua mãe não quer que eu escreva."
+* "Ela diz que vocês dois juntos dão conta. Eu fico pensando no 'juntos'."
+* "Quando você tinha sete anos, ela te chamou de homem da casa e eu estava do lado e não falei nada. O homem da casa era eu."
+* "Você não precisa salvar a sua irmã, Andrew. Você precisava ter tido quem salvasse você."
+* "Se der para sair, sai. Se ela quiser ir junto, que vá andando com as pernas dela."
+Andrew (chorando): ...
+* Não tem telefone. Não tem endereço. Só o carimbo de uma cidade com nome de santo.
