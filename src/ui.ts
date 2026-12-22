@@ -524,7 +524,7 @@ function descreve(v: Vaga) {
 const htmlOpcoes = () => `
   <label class="op"><input type="checkbox" id="op-tempo" ${opcoes.tempo ? 'checked' : ''}> Escolhas com tempo (${SEGUNDOS_ESCOLHA} segundos)</label>
   <label class="op">Volume <input type="range" id="op-vol" min="0" max="1" step="0.05" value="${opcoes.volume}"></label>${REGISTRA ? `
-  <label class="op"><input type="checkbox" id="op-prog" ${opcoes.progresso ? 'checked' : ''}> Enviar meu progresso</label>
+  <label class="op"><input type="checkbox" id="op-prog" ${opcoes.progresso ? 'checked' : ''}> Enviar meu nick e progresso ao autor do jogo</label>
   <label class="op">Nick <input type="text" id="op-nick" maxlength="20" autocomplete="off" spellcheck="false"></label>` : ''}`;
 function ligaOpcoes() {
   document.querySelector<HTMLInputElement>('#op-prog')?.addEventListener('change', (e) => {
@@ -532,7 +532,7 @@ function ligaOpcoes() {
     salvarOpcoes();
   });
   const nick = document.querySelector<HTMLInputElement>('#op-nick');
-  if (nick) nick.value = opcoes.nick ?? '';
+  if (nick) nick.value = opcoes.nick;
   nick?.addEventListener('input', () => {
     opcoes.nick = nick.value.trim();
     salvarOpcoes();
@@ -572,17 +572,18 @@ export async function menuPausa(): Promise<'nada' | 'carregou' | 'titulo'> {
 
 /** Pergunta o nick uma vez, na versão do site que registra o progresso. */
 export async function pedeNick() {
-  if (!REGISTRA || !opcoes.progresso || opcoes.nick !== null) return;
-  const p = abrirPainel('nick', `<h2>Como te chamamos?</h2><form><input type="text" id="nick" maxlength="20" autocomplete="off" spellcheck="false" aria-label="Seu nick" placeholder="Seu nick">
-    <p class="nota">O autor do jogo vê este nick junto do seu progresso. Não use seu nome completo. Dá para desligar em Configurações.</p>
-    <div class="linha"><button type="submit">Começar</button><button type="button" data-fecha>Jogar sem nick</button></div></form>`, false);
+  if (!REGISTRA || !opcoes.progresso || opcoes.nick) return;
+  const p = abrirPainel('nick', `<h2>Como te chamamos?</h2><form><input type="text" id="nick" maxlength="20" autocomplete="off" spellcheck="false" aria-label="Seu nick" placeholder="Seu nick" required>
+    <button type="submit">Começar</button></form>`, false);
   el.painel.querySelector('form')!.addEventListener('submit', (e) => {
     e.preventDefault();
-    opcoes.nick = $<HTMLInputElement>('#nick').value.trim();
+    const campo = $<HTMLInputElement>('#nick');
+    campo.value = campo.value.trim();
+    if (!campo.reportValidity()) return;
+    opcoes.nick = campo.value;
     fecharPainel();
   });
   await p;
-  opcoes.nick ??= '';
   salvarOpcoes();
 }
 

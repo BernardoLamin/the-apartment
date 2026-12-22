@@ -34,7 +34,7 @@ export function envia(sempre = false) {
   // texto simples: dispensa a consulta prévia do navegador e continua valendo com a aba fechando
   void fetch(`${URL_PROGRESSO}/progresso`, {
     method: 'POST', keepalive: true, credentials: 'omit', referrerPolicy: 'no-referrer',
-    body: JSON.stringify({ id, jogador: jogador(), nick: opcoes.nick ?? '', passo, sala, segundos, fome, sanidade, confianca, escolhas, lembrancas: lembrancas.length, final: passo === 'c3_fim' ? escolhas.final : undefined, pulou: !!flags.pulou, celular: matchMedia('(pointer: coarse)').matches }),
+    body: JSON.stringify({ id, jogador: jogador(), nick: opcoes.nick, passo, sala, segundos, fome, sanidade, confianca, escolhas, lembrancas: lembrancas.length, final: passo === 'c3_fim' ? escolhas.final : undefined, pulou: !!flags.pulou, celular: matchMedia('(pointer: coarse)').matches }),
   }).catch(() => { /* sem internet, o jogo segue igual */ });
 }
 

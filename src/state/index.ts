@@ -55,8 +55,7 @@ const novo = (): Estado => ({
 
 export let estado: Estado = novo();
 
-/** nick: null enquanto a pessoa não respondeu, '' se preferiu não dizer */
-export const opcoes = { tempo: false, volume: 0.7, progresso: true, nick: null as string | null, ...ler<object>('apto:opcoes') };
+export const opcoes = { tempo: false, volume: 0.7, progresso: true, nick: '', ...ler<object>('apto:opcoes') };
 
 export const recomecar = () => { estado = novo(); };
 
